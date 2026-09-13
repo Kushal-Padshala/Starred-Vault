@@ -1,0 +1,12 @@
+01-AI-Agents-Frameworks:UL_kwDOCqwZhs4AeU3I:AI Agents & Skills
+02-Foundation-Models-Inference:UL_kwDOCqwZhs4AeU1c:AI Models & Frameworks
+03-RAG-Search-Document-AI:UL_kwDOCqwZhs4AiUV_:RAG & Document AI
+04-Speech-Voice-Audio-AI:UL_kwDOCqwZhs4AeU1d:Audio & Voice AI
+05-Vision-3D-Creative-Media:UL_kwDOCqwZhs4AiUWI:Vision & 3D Media AI
+06-UI-UX-Animation-Frontend:UL_kwDOCqwZhs4AeU3J:UI, UX & Design
+07-Web-Scraping-Automation:UL_kwDOCqwZhs4AeU1k:Web Scraping & Automation
+08-Developer-Tools-CLI:UL_kwDOCqwZhs4AeU1g:Developer Tools & Infra
+09-Networking-Infrastructure-SelfHosted:UL_kwDOCqwZhs4AiUWJ:Networking & Self-Hosted
+10-Security-Hardware-Experiments:UL_kwDOCqwZhs4AiUWK:Security & Systems
+11-Trading-Prediction-Markets:UL_kwDOCqwZhs4AeU1o:Trading, Security & Misc
+12-Curated-Lists-APIs:UL_kwDOCqwZhs4AeU1l:Curated API Lists
