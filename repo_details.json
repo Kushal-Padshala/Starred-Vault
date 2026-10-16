@@ -2474,5 +2474,21 @@
       "geolocation"
     ],
     "node_id": "R_kgDOJXFz5Q"
+  },
+  {
+    "full_name": "storytold/deckcraft",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "An open-source, clean-room reimplementation of Microsoft PowerPoint written entirely in pure Rust.",
+    "html_url": "https://github.com/storytold/deckcraft",
+    "stars": 3463,
+    "language": "Rust",
+    "topics": [],
+    "tags": [
+      "presentation",
+      "rust",
+      "clean-room"
+    ],
+    "node_id": "R_kgDOU_DdmA"
   }
 ]
