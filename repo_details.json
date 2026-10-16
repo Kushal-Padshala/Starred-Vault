@@ -2700,5 +2700,30 @@
       "drafting"
     ],
     "node_id": "R_kgDOU_DMSg"
+  },
+  {
+    "full_name": "storytold/pdfcraft",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Scratch-built high-performance PDF reader, editor, and manipulator developed in pure Rust.",
+    "html_url": "https://github.com/storytold/pdfcraft",
+    "stars": 14517,
+    "language": "Rust",
+    "topics": [
+      "document-processing",
+      "documents",
+      "pdf",
+      "pdf-generation",
+      "pdf-processing",
+      "pdf-tools",
+      "pdf-viewer",
+      "rust"
+    ],
+    "tags": [
+      "pdf-editor",
+      "rust",
+      "document-tools"
+    ],
+    "node_id": "R_kgDOU1UaEg"
   }
 ]
