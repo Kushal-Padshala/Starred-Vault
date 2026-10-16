@@ -2662,5 +2662,27 @@
       "ast-analysis"
     ],
     "node_id": "R_kgDOR4-pDw"
+  },
+  {
+    "full_name": "zeusinsight/FinderSearch",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Native macOS file browser featuring lightning-fast fuzzy search powered by an fsearch engine.",
+    "html_url": "https://github.com/zeusinsight/FinderSearch",
+    "stars": 669,
+    "language": "Swift",
+    "topics": [
+      "appkit",
+      "file-manager",
+      "macos",
+      "search",
+      "swift"
+    ],
+    "tags": [
+      "macos",
+      "fuzzy-search",
+      "file-manager"
+    ],
+    "node_id": "R_kgDOVCGkwQ"
   }
 ]
