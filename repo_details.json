@@ -3048,5 +3048,21 @@
       "growth"
     ],
     "node_id": "MDEwOlJlcG9zaXRvcnkxNjg5NDc3Mg=="
+  },
+  {
+    "full_name": "rit3zh/expo-dynamic-notifications",
+    "category_id": "06-UI-UX-Animation-Frontend",
+    "category_title": "UI/UX, Animation & Frontend Systems",
+    "one_line_description": "Dynamic Island\u2013styled interactive in-app notification toasts and banners for React Native.",
+    "html_url": "https://github.com/rit3zh/expo-dynamic-notifications",
+    "stars": 263,
+    "language": "TypeScript",
+    "topics": [],
+    "tags": [
+      "dynamic-island",
+      "react-native",
+      "in-app-alerts"
+    ],
+    "node_id": "R_kgDOUgDMUg"
   }
 ]
