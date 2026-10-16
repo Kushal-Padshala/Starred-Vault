@@ -2890,5 +2890,28 @@
       "whisper"
     ],
     "node_id": "R_kgDOI8jj-Q"
+  },
+  {
+    "full_name": "latent-spaces/brag",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "CLI tool that turns newly built codebases into shareable motion demo videos with a single prompt.",
+    "html_url": "https://github.com/latent-spaces/brag",
+    "stars": 16171,
+    "language": "Python",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "hyperframes",
+      "launch-video",
+      "video-generation"
+    ],
+    "tags": [
+      "demo-generator",
+      "claude-code",
+      "video-cli"
+    ],
+    "node_id": "R_kgDOS8p5sw"
   }
 ]
