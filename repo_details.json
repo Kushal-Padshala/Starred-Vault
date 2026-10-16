@@ -2833,5 +2833,21 @@
       "local-first"
     ],
     "node_id": "R_kgDORTXxrg"
+  },
+  {
+    "full_name": "odysseus-dev/odysseus",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Privacy-centric self-hosted AI workspace providing private document indexing and collaborative models.",
+    "html_url": "https://github.com/odysseus-dev/odysseus",
+    "stars": 93631,
+    "language": "Python",
+    "topics": [],
+    "tags": [
+      "self-hosted",
+      "ai-workspace",
+      "privacy"
+    ],
+    "node_id": "R_kgDOStCJPg"
   }
 ]
