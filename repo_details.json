@@ -3096,5 +3096,27 @@
       "wasm"
     ],
     "node_id": "R_kgDOUaw53g"
+  },
+  {
+    "full_name": "google/artemis",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Google's framework translating natural-language instructions into reliable end-to-end Android automation.",
+    "html_url": "https://github.com/google/artemis",
+    "stars": 11913,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "android",
+      "google",
+      "test-automation",
+      "testing"
+    ],
+    "tags": [
+      "android-automation",
+      "mobile-agents",
+      "benchmarks"
+    ],
+    "node_id": "R_kgDOT3oQWg"
   }
 ]
