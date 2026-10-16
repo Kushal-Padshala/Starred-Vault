@@ -2995,5 +2995,35 @@
       "blur-effects"
     ],
     "node_id": "R_kgDOTlrcDQ"
+  },
+  {
+    "full_name": "NandhaKishorM/laya",
+    "category_id": "02-Foundation-Models-Inference",
+    "category_title": "Foundation Models & Inference Engines",
+    "one_line_description": "Non-autoregressive System 1 decision engine executing typed choices and scores in a single forward pass.",
+    "html_url": "https://github.com/NandhaKishorM/laya",
+    "stars": 33068,
+    "language": "Python",
+    "topics": [
+      "calibration",
+      "classification",
+      "decision-model",
+      "huggingface",
+      "jev",
+      "modernbert",
+      "multilingual",
+      "nlp",
+      "python",
+      "pytorch",
+      "routing",
+      "typed-decisions",
+      "zero-shot"
+    ],
+    "tags": [
+      "system-1",
+      "decision-engine",
+      "fast-inference"
+    ],
+    "node_id": "R_kgDOUfqq7Q"
   }
 ]
