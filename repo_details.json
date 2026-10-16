@@ -3080,5 +3080,21 @@
       "headless"
     ],
     "node_id": "R_kgDOUeBQeg"
+  },
+  {
+    "full_name": "opencoredev/bg0",
+    "category_id": "05-Vision-3D-Creative-Media",
+    "category_title": "Vision, 3D & Creative Media AI",
+    "one_line_description": "Zero-install, browser-local AI background removal running privately client-side via WebAssembly.",
+    "html_url": "https://github.com/opencoredev/bg0",
+    "stars": 363,
+    "language": "TypeScript",
+    "topics": [],
+    "tags": [
+      "background-removal",
+      "client-side-ai",
+      "wasm"
+    ],
+    "node_id": "R_kgDOUaw53g"
   }
 ]
