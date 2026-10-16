@@ -3118,5 +3118,39 @@
       "benchmarks"
     ],
     "node_id": "R_kgDOT3oQWg"
+  },
+  {
+    "full_name": "ComposioHQ/composio",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Unified tool orchestration platform and SDK providing 1,000+ app integrations for AI agents.",
+    "html_url": "https://github.com/ComposioHQ/composio",
+    "stars": 30579,
+    "language": "TypeScript",
+    "topics": [
+      "agentic-ai",
+      "agents",
+      "ai",
+      "ai-agents",
+      "aiagents",
+      "developer-tools",
+      "function-calling",
+      "gpt-4",
+      "javascript",
+      "js",
+      "llm",
+      "llmops",
+      "mcp",
+      "python",
+      "remote-mcp-server",
+      "sse",
+      "typescript"
+    ],
+    "tags": [
+      "tool-orchestration",
+      "mcp",
+      "integrations"
+    ],
+    "node_id": "R_kgDOLW_YDA"
   }
 ]
