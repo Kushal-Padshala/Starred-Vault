@@ -2950,5 +2950,34 @@
       "binary-analysis"
     ],
     "node_id": "R_kgDOSB6hVQ"
+  },
+  {
+    "full_name": "trufflesecurity/trufflehog",
+    "category_id": "10-Security-Hardware-Experiments",
+    "category_title": "Security, Hardware & Spatial Experiments",
+    "one_line_description": "High-performance leaked credential and secrets scanner with real-time verification against remote APIs.",
+    "html_url": "https://github.com/trufflesecurity/trufflehog",
+    "stars": 28530,
+    "language": "Go",
+    "topics": [
+      "credentials",
+      "devsecops",
+      "dynamic-analysis",
+      "precommit",
+      "scanning",
+      "secret",
+      "secret-management",
+      "secrets",
+      "security",
+      "security-tools",
+      "trufflehog",
+      "verification"
+    ],
+    "tags": [
+      "secret-scanner",
+      "devsecops",
+      "credential-security"
+    ],
+    "node_id": "MDEwOlJlcG9zaXRvcnk3NzcyNjE3Nw=="
   }
 ]
