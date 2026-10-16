@@ -2979,5 +2979,21 @@
       "credential-security"
     ],
     "node_id": "MDEwOlJlcG9zaXRvcnk3NzcyNjE3Nw=="
+  },
+  {
+    "full_name": "rit3zh/expo-backdrop",
+    "category_id": "06-UI-UX-Animation-Frontend",
+    "category_title": "UI/UX, Animation & Frontend Systems",
+    "one_line_description": "Hardware-accelerated native blur and backdrop view primitives tailored for React Native and Expo.",
+    "html_url": "https://github.com/rit3zh/expo-backdrop",
+    "stars": 413,
+    "language": "Kotlin",
+    "topics": [],
+    "tags": [
+      "expo",
+      "react-native",
+      "blur-effects"
+    ],
+    "node_id": "R_kgDOTlrcDQ"
   }
 ]
