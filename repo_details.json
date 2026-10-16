@@ -2506,5 +2506,21 @@
       "desktop-app"
     ],
     "node_id": "R_kgDOU_PZLA"
+  },
+  {
+    "full_name": "rbrown101010/bluey-by-riley",
+    "category_id": "06-UI-UX-Animation-Frontend",
+    "category_title": "UI/UX, Animation & Frontend Systems",
+    "one_line_description": "Interactive animated blueberry character bridging iOS and macOS with expressive tracking eyes.",
+    "html_url": "https://github.com/rbrown101010/bluey-by-riley",
+    "stars": 392,
+    "language": "Swift",
+    "topics": [],
+    "tags": [
+      "swift",
+      "animation",
+      "macos-companion"
+    ],
+    "node_id": "R_kgDOU5GU9A"
   }
 ]
