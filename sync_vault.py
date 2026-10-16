@@ -1,6 +1,5 @@
 import json
 import os
-import shutil
 import subprocess
 
 CATEGORY_DEFS = {
@@ -126,7 +125,7 @@ def sync():
     for idx, (cat_id, cat_info) in enumerate(CATEGORY_DEFS.items(), 1):
         anchor = cat_info["title"].lower().replace("&", "").replace(",", "").replace("/", "").replace("  ", " ").strip().replace(" ", "-")
         cat_items = cat_grouped.get(cat_id, [])
-        sample_repos = ", ".join([f"[`{r['full_name'].split('/')[-1]}`](#{anchor})" for r in cat_items[:3]])
+        sample_repos = ", ".join([f"[`{r['full_name'].split('/')[-1]}`](#-{anchor})" for r in cat_items[:3]])
         readme_lines.append(f"| {idx:02d} | [{cat_info['icon']} {cat_info['title']}](#-{anchor}) | **{len(cat_items)}** | {sample_repos} |")
 
     readme_lines.extend(["", "---", ""])
@@ -157,14 +156,14 @@ def sync():
     readme_lines.extend([
         "## ⚡ Quick Search by Topic",
         "",
-        "- **AI Agents & Runtimes**: [`browser-use`](https://github.com/browser-use/browser-use), [`agent-lightning`](https://github.com/microsoft/agent-lightning), [`llm-council`](https://github.com/karpathy/llm-council), [`claude-mem`](https://github.com/thedotmack/claude-mem), [`superpowers`](https://github.com/obra/superpowers), [`jcode`](https://github.com/1jehuang/jcode)",
-        "- **Efficient LLM Inference**: [`BitNet`](https://github.com/microsoft/BitNet), [`dflash`](https://github.com/z-lab/dflash), [`MSA`](https://github.com/EverMind-AI/MSA), [`Mojo/MAX`](https://github.com/modular/modular)",
-        "- **Speech & Voice Synthesis**: [`MOSS-TTS-Nano`](https://github.com/OpenMOSS/MOSS-TTS-Nano), [`VoiceStudio`](https://github.com/debpalash/VoiceStudio), [`voice-pro`](https://github.com/abus-aikorea/voice-pro), [`dograh`](https://github.com/dograh-hq/dograh), [`Patter`](https://github.com/PatterAI/Patter)",
-        "- **Vision & 3D**: [`ComfyUI`](https://github.com/Comfy-Org/ComfyUI), [`gaussian-splatting`](https://github.com/graphdeco-inria/gaussian-splatting), [`TRELLIS.2`](https://github.com/microsoft/TRELLIS.2), [`MultiTalk`](https://github.com/MeiGen-AI/MultiTalk)",
-        "- **UI/UX Polish & Motion**: [`impeccable`](https://github.com/pbakaus/impeccable), [`make-interfaces-feel-better`](https://github.com/jakubkrehel/make-interfaces-feel-better), [`animata`](https://github.com/codse/animata), [`open-design`](https://github.com/nexu-io/open-design)",
-        "- **Stealth Scraping & Anti-Bot**: [`Scrapling`](https://github.com/D4Vinci/Scrapling), [`camofox-browser`](https://github.com/jo-inc/camofox-browser), [`pinchtab`](https://github.com/pinchtab/pinchtab), [`stealth-browser-mcp`](https://github.com/vibheksoni/stealth-browser-mcp)",
-        "- **Screen Recording & Demos**: [`openscreen`](https://github.com/siddharthvaddem/openscreen), [`Recordly`](https://github.com/webadderallorg/Recordly), [`Maya`](https://github.com/ronaldo-avalos/Maya)",
-        "- **Privacy & Self-Hosted**: [`pi-hole`](https://github.com/pi-hole/pi-hole), [`AdGuardHome`](https://github.com/AdguardTeam/AdGuardHome), [`CasaOS`](https://github.com/IceWhaleTech/CasaOS), [`floci`](https://github.com/floci-io/floci), [`ntfy`](https://github.com/binwiederhier/ntfy)",
+        "- **AI Agents & Runtimes**: [`browser-use`](https://github.com/browser-use/browser-use), [`agent-lightning`](https://github.com/microsoft/agent-lightning), [`composio`](https://github.com/ComposioHQ/composio), [`openhuman`](https://github.com/tinyhumansai/openhuman), [`pentagi`](https://github.com/vxcontrol/pentagi), [`artemis`](https://github.com/google/artemis)",
+        "- **Efficient LLM Inference**: [`BitNet`](https://github.com/microsoft/BitNet), [`laya`](https://github.com/NandhaKishorM/laya), [`dflash`](https://github.com/z-lab/dflash), [`MSA`](https://github.com/EverMind-AI/MSA), [`Mojo/MAX`](https://github.com/modular/modular)",
+        "- **Speech & Voice Synthesis**: [`faster-whisper`](https://github.com/SYSTRAN/faster-whisper), [`MOSS-TTS-Nano`](https://github.com/OpenMOSS/MOSS-TTS-Nano), [`VoiceStudio`](https://github.com/debpalash/VoiceStudio), [`voice-pro`](https://github.com/abus-aikorea/voice-pro), [`dograh`](https://github.com/dograh-hq/dograh)",
+        "- **Vision & 3D**: [`ComfyUI`](https://github.com/Comfy-Org/ComfyUI), [`bg0`](https://github.com/opencoredev/bg0), [`photocraft`](https://github.com/storytold/photocraft), [`filmcraft`](https://github.com/storytold/filmcraft), [`gaussian-splatting`](https://github.com/graphdeco-inria/gaussian-splatting)",
+        "- **UI/UX Polish & Motion**: [`impeccable`](https://github.com/pbakaus/impeccable), [`expo-backdrop`](https://github.com/rit3zh/expo-backdrop), [`expo-dynamic-notifications`](https://github.com/rit3zh/expo-dynamic-notifications), [`bluey-by-riley`](https://github.com/rbrown101010/bluey-by-riley), [`animata`](https://github.com/codse/animata)",
+        "- **Stealth Scraping & Anti-Bot**: [`jev-ultrafast`](https://github.com/browser-use/jev-ultrafast), [`Scrapling`](https://github.com/D4Vinci/Scrapling), [`camofox-browser`](https://github.com/jo-inc/camofox-browser), [`pinchtab`](https://github.com/pinchtab/pinchtab)",
+        "- **Developer Power Tools & Graphs**: [`graphify`](https://github.com/Graphify-Labs/graphify), [`rea`](https://github.com/morluto/rea), [`FinderSearch`](https://github.com/zeusinsight/FinderSearch), [`cadcraft`](https://github.com/storytold/cadcraft), [`pdfcraft`](https://github.com/storytold/pdfcraft), [`wordcraft`](https://github.com/storytold/wordcraft), [`deckcraft`](https://github.com/storytold/deckcraft)",
+        "- **Security & Privacy**: [`trufflehog`](https://github.com/trufflesecurity/trufflehog), [`GhostTrack`](https://github.com/HunxByts/GhostTrack), [`GhidraMCP`](https://github.com/LaurieWired/GhidraMCP), [`pi-hole`](https://github.com/pi-hole/pi-hole), [`plexo`](https://github.com/anmolkapil/plexo)",
         "",
         "---",
         "",
