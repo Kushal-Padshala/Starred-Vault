@@ -2625,5 +2625,42 @@
       "offline-assistant"
     ],
     "node_id": "R_kgDOU02sxg"
+  },
+  {
+    "full_name": "Graphify-Labs/graphify",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Deterministic code graph engine converting repositories and docs into queryable AST Leiden knowledge graphs.",
+    "html_url": "https://github.com/Graphify-Labs/graphify",
+    "stars": 126968,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "antigravity",
+      "ast",
+      "claude-code",
+      "code-analysis",
+      "code-search",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "gemini",
+      "graphify",
+      "graphrag",
+      "knowledge-graph",
+      "leiden",
+      "llm",
+      "mcp",
+      "openclaw",
+      "rag",
+      "skills",
+      "tree-sitter"
+    ],
+    "tags": [
+      "code-graph",
+      "knowledge-graph",
+      "ast-analysis"
+    ],
+    "node_id": "R_kgDOR4-pDw"
   }
 ]
