@@ -2772,5 +2772,21 @@
       "graphics"
     ],
     "node_id": "R_kgDOU1UDDw"
+  },
+  {
+    "full_name": "blendi-remade/agentcraft",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Modular agent framework and sandbox orchestrator for building multi-step agent environments.",
+    "html_url": "https://github.com/blendi-remade/agentcraft",
+    "stars": 799,
+    "language": "Java",
+    "topics": [],
+    "tags": [
+      "agent-framework",
+      "java",
+      "orchestration"
+    ],
+    "node_id": "R_kgDOU5iEIw"
   }
 ]
