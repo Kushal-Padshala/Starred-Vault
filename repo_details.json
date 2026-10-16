@@ -2438,5 +2438,41 @@
       "turboquant"
     ],
     "node_id": "R_kgDORzZdYw"
+  },
+  {
+    "full_name": "HunxByts/GhostTrack",
+    "category_id": "10-Security-Hardware-Experiments",
+    "category_title": "Security, Hardware & Spatial Experiments",
+    "one_line_description": "Lightweight OSINT and mobile geolocation tracker leveraging phone numbers and IP coordinates.",
+    "html_url": "https://github.com/HunxByts/GhostTrack",
+    "stars": 18983,
+    "language": "Python",
+    "topics": [
+      "cybersecurity",
+      "fyp",
+      "hacking",
+      "hacking-tool",
+      "indonesia",
+      "information",
+      "information-gathering",
+      "ip-geolocation",
+      "linux",
+      "osint",
+      "osint-python",
+      "osint-tool",
+      "pentesting",
+      "phone-number",
+      "python",
+      "python-hacking",
+      "termux",
+      "termux-hacks",
+      "termux-tool"
+    ],
+    "tags": [
+      "osint",
+      "security",
+      "geolocation"
+    ],
+    "node_id": "R_kgDOJXFz5Q"
   }
 ]
