@@ -2788,5 +2788,21 @@
       "orchestration"
     ],
     "node_id": "R_kgDOU5iEIw"
+  },
+  {
+    "full_name": "Jakeschincariol/instagram-agent-skill",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Suite of thirteen Claude skills running Instagram account operations, hook generation, and research.",
+    "html_url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+    "stars": 1539,
+    "language": "Python",
+    "topics": [],
+    "tags": [
+      "claude-skills",
+      "instagram-automation",
+      "social-ai"
+    ],
+    "node_id": "R_kgDOUZDaWQ"
   }
 ]
