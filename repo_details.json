@@ -2490,5 +2490,21 @@
       "clean-room"
     ],
     "node_id": "R_kgDOU_DdmA"
+  },
+  {
+    "full_name": "storytold/wordcraft",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Fast, lightweight clean-room reimplementation of Microsoft Word built from scratch in pure Rust.",
+    "html_url": "https://github.com/storytold/wordcraft",
+    "stars": 13267,
+    "language": "Rust",
+    "topics": [],
+    "tags": [
+      "word-processor",
+      "rust",
+      "desktop-app"
+    ],
+    "node_id": "R_kgDOU_PZLA"
   }
 ]
