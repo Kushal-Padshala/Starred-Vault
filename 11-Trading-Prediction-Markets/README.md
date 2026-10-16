@@ -11,6 +11,6 @@
 ### [suislanchez/polymarket-kalshi-weather-bot](https://github.com/suislanchez/polymarket-kalshi-weather-bot)
 - **What it does**: Quantitative trading bot leveraging 31-member GFS weather ensemble forecasts to trade Polymarket and Kalshi contracts.
 - **Primary Stack**: `Python`
-- **Stars**: ⭐ 745
+- **Stars**: ⭐ 782
 - **Tags**: `#prediction-markets` `#polymarket` `#kalshi` `#weather-trading`
 
