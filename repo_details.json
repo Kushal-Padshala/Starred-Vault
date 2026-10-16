@@ -2538,5 +2538,40 @@
       "desktop-automation"
     ],
     "node_id": "R_kgDOVE_S5A"
+  },
+  {
+    "full_name": "vxcontrol/pentagi",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Fully autonomous multi-agent offensive security system for end-to-end penetration testing.",
+    "html_url": "https://github.com/vxcontrol/pentagi",
+    "stars": 30529,
+    "language": "Go",
+    "topics": [
+      "ai-agents",
+      "ai-security-tool",
+      "anthropic",
+      "autonomous-agents",
+      "golang",
+      "gpt",
+      "graphql",
+      "multi-agent-system",
+      "offensive-security",
+      "open-source",
+      "openai",
+      "penetration-testing",
+      "penetration-testing-tools",
+      "react",
+      "security-automation",
+      "security-testing",
+      "security-tools",
+      "self-hosted"
+    ],
+    "tags": [
+      "ai-agents",
+      "pentesting",
+      "autonomous-security"
+    ],
+    "node_id": "R_kgDONmu-ag"
   }
 ]
