@@ -2849,5 +2849,21 @@
       "privacy"
     ],
     "node_id": "R_kgDOStCJPg"
+  },
+  {
+    "full_name": "LaurieWired/GhidraMCP",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Model Context Protocol server connecting LLMs directly to Ghidra for interactive reverse engineering.",
+    "html_url": "https://github.com/LaurieWired/GhidraMCP",
+    "stars": 11293,
+    "language": "Java",
+    "topics": [],
+    "tags": [
+      "mcp-server",
+      "ghidra",
+      "reverse-engineering"
+    ],
+    "node_id": "R_kgDOONK_fA"
   }
 ]
