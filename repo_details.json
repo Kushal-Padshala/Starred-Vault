@@ -3025,5 +3025,28 @@
       "fast-inference"
     ],
     "node_id": "R_kgDOUfqq7Q"
+  },
+  {
+    "full_name": "mmccaff/PlacesToPostYourStartup",
+    "category_id": "12-Curated-Lists-APIs",
+    "category_title": "Curated Resources, Free APIs & Directory Lists",
+    "one_line_description": "Hand-curated directory of launch pads, communities, and portals to acquire early beta adopters.",
+    "html_url": "https://github.com/mmccaff/PlacesToPostYourStartup",
+    "stars": 8091,
+    "language": "Other",
+    "topics": [
+      "awesome",
+      "awesome-list",
+      "hacktoberfest",
+      "list",
+      "marketing",
+      "startups"
+    ],
+    "tags": [
+      "startup-launch",
+      "directories",
+      "growth"
+    ],
+    "node_id": "MDEwOlJlcG9zaXRvcnkxNjg5NDc3Mg=="
   }
 ]
