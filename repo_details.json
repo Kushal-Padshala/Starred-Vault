@@ -2573,5 +2573,32 @@
       "autonomous-security"
     ],
     "node_id": "R_kgDONmu-ag"
+  },
+  {
+    "full_name": "anmolkapil/plexo",
+    "category_id": "09-Networking-Infrastructure-SelfHosted",
+    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
+    "one_line_description": "Cross-platform download accelerator that pools multiple network adapters and connections concurrently.",
+    "html_url": "https://github.com/anmolkapil/plexo",
+    "stars": 4451,
+    "language": "TypeScript",
+    "topics": [
+      "bandwidth-aggregation",
+      "cross-platform",
+      "desktop-app",
+      "downloader",
+      "downloadmanager",
+      "linux",
+      "macos",
+      "multiconnection",
+      "parallel-downloads",
+      "windows"
+    ],
+    "tags": [
+      "networking",
+      "download-accelerator",
+      "bandwidth-bonding"
+    ],
+    "node_id": "R_kgDOUbsqXw"
   }
 ]
