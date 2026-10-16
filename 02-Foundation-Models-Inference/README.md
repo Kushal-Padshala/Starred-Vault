@@ -20,6 +20,12 @@
 - **Stars**: ⭐ 34,525
 - **Tags**: `#time-series` `#forecasting` `#foundation-model` `#google`
 
+### [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)
+- **What it does**: Non-autoregressive System 1 decision engine executing typed choices and scores in a single forward pass.
+- **Primary Stack**: `Python`
+- **Stars**: ⭐ 33,068
+- **Tags**: `#system-1` `#decision-engine` `#fast-inference`
+
 ### [modular/modular](https://github.com/modular/modular)
 - **What it does**: Next-generation AI engine and development stack featuring the MAX inference platform and Mojo language.
 - **Primary Stack**: `Mojo`
@@ -49,10 +55,4 @@
 - **Primary Stack**: `Jupyter Notebook`
 - **Stars**: ⭐ 2,561
 - **Tags**: `#liquid-ai` `#lfm` `#edge-ai` `#cookbook`
-
-### [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)
-- **What it does**: Non-autoregressive System 1 decision engine executing typed choices and scores in a single forward pass.
-- **Primary Stack**: `Python`
-- **Stars**: ⭐ 33,068
-- **Tags**: `#system-1` `#decision-engine` `#fast-inference`
 

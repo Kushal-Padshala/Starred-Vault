@@ -8,6 +8,18 @@
 
 ## Repositories in this Category
 
+### [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog)
+- **What it does**: High-performance leaked credential and secrets scanner with real-time verification against remote APIs.
+- **Primary Stack**: `Go`
+- **Stars**: ⭐ 28,530
+- **Tags**: `#secret-scanner` `#devsecops` `#credential-security`
+
+### [HunxByts/GhostTrack](https://github.com/HunxByts/GhostTrack)
+- **What it does**: Lightweight OSINT and mobile geolocation tracker leveraging phone numbers and IP coordinates.
+- **Primary Stack**: `Python`
+- **Stars**: ⭐ 18,983
+- **Tags**: `#osint` `#security` `#geolocation`
+
 ### [louis-e/arnis](https://github.com/louis-e/arnis)
 - **What it does**: Procedural generator that converts real-world geographic coordinates into detailed Minecraft worlds via OpenStreetMap.
 - **Primary Stack**: `Rust`
@@ -31,16 +43,4 @@
 - **Primary Stack**: `HTML`
 - **Stars**: ⭐ 1,825
 - **Tags**: `#steganography` `#steganalysis` `#security-tools`
-
-### [HunxByts/GhostTrack](https://github.com/HunxByts/GhostTrack)
-- **What it does**: Lightweight OSINT and mobile geolocation tracker leveraging phone numbers and IP coordinates.
-- **Primary Stack**: `Python`
-- **Stars**: ⭐ 18,983
-- **Tags**: `#osint` `#security` `#geolocation`
-
-### [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog)
-- **What it does**: High-performance leaked credential and secrets scanner with real-time verification against remote APIs.
-- **Primary Stack**: `Go`
-- **Stars**: ⭐ 28,530
-- **Tags**: `#secret-scanner` `#devsecops` `#credential-security`
 

@@ -14,6 +14,12 @@
 - **Stars**: ⭐ 69,386
 - **Tags**: `#voice-cloning` `#elevenlabs-alt` `#speech-studio` `#local-ai`
 
+### [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper)
+- **What it does**: Reimplementation of OpenAI's Whisper speech-to-text using CTranslate2, delivering 4x speedups.
+- **Primary Stack**: `Python`
+- **Stars**: ⭐ 25,883
+- **Tags**: `#speech-to-text` `#ctranslate2` `#whisper`
+
 ### [abus-aikorea/voice-pro](https://github.com/abus-aikorea/voice-pro)
 - **What it does**: All-in-one Gradio WebUI for zero-shot voice cloning, multi-engine speech synthesis, and Demucs vocal isolation.
 - **Primary Stack**: `Python`
@@ -55,10 +61,4 @@
 - **Primary Stack**: `Kotlin`
 - **Stars**: ⭐ 189
 - **Tags**: `#android-client` `#music-player` `#liquid-glass` `#dsp`
-
-### [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper)
-- **What it does**: Reimplementation of OpenAI's Whisper speech-to-text using CTranslate2, delivering 4x speedups.
-- **Primary Stack**: `Python`
-- **Stars**: ⭐ 25,883
-- **Tags**: `#speech-to-text` `#ctranslate2` `#whisper`
 

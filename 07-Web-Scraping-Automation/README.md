@@ -20,6 +20,12 @@
 - **Stars**: ⭐ 25,959
 - **Tags**: `#n8n-templates` `#workflow-automation` `#no-code-ai`
 
+### [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast)
+- **What it does**: Ultralight, low-latency web automation agent optimized for high-throughput headless browser operations.
+- **Primary Stack**: `Python`
+- **Stars**: ⭐ 23,029
+- **Tags**: `#web-agent` `#browser-automation` `#headless`
+
 ### [jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser)
 - **What it does**: Stealth headless browser engineered to bypass Cloudflare, bot fingerprinting, and anti-scraping protections.
 - **Primary Stack**: `JavaScript`
@@ -49,10 +55,4 @@
 - **Primary Stack**: `Python`
 - **Stars**: ⭐ 2,107
 - **Tags**: `#google-flights` `#scraper-api` `#travel-data`
-
-### [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast)
-- **What it does**: Ultralight, low-latency web automation agent optimized for high-throughput headless browser operations.
-- **Primary Stack**: `Python`
-- **Stars**: ⭐ 23,029
-- **Tags**: `#web-agent` `#browser-automation` `#headless`
 

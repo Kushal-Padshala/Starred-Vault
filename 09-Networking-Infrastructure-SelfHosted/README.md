@@ -14,17 +14,17 @@
 - **Stars**: ⭐ 61,287
 - **Tags**: `#dns-sinkhole` `#ad-blocker` `#raspberry-pi` `#privacy`
 
-### [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS)
-- **What it does**: Elegant, community-driven personal cloud operating system for easily managing Docker containers on home servers.
-- **Primary Stack**: `Go`
-- **Stars**: ⭐ 37,315
-- **Tags**: `#personal-cloud` `#docker-manager` `#home-server` `#casaos`
-
 ### [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome)
 - **What it does**: Self-hosted network-wide DNS server with integrated ad-blocking, parental control, and privacy dashboard.
 - **Primary Stack**: `TypeScript`
 - **Stars**: ⭐ 37,462
 - **Tags**: `#adguard-home` `#dns-server` `#privacy` `#golang`
+
+### [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS)
+- **What it does**: Elegant, community-driven personal cloud operating system for easily managing Docker containers on home servers.
+- **Primary Stack**: `Go`
+- **Stars**: ⭐ 37,315
+- **Tags**: `#personal-cloud` `#docker-manager` `#home-server` `#casaos`
 
 ### [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy)
 - **What it does**: Lightweight HTTP-based pub-sub push notification service that delivers alerts to phones via simple POST requests.
@@ -68,27 +68,27 @@
 - **Stars**: ⭐ 7,103
 - **Tags**: `#dns-tunnel` `#vpn` `#censorship-circumvention`
 
-### [jedisct1/dsvpn](https://github.com/jedisct1/dsvpn)
-- **What it does**: Minimalist, dead-simple point-to-point VPN protocol and client designed to traverse restrictive firewalls.
-- **Primary Stack**: `C`
-- **Stars**: ⭐ 5,817
-- **Tags**: `#dead-simple-vpn` `#tcp-udp-vpn` `#c-networking`
-
 ### [NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms)
 - **What it does**: Programmatic SMS gateway software turning Android smartphones into send/receive messaging hubs via HTTP.
 - **Primary Stack**: `Go`
 - **Stars**: ⭐ 6,023
 - **Tags**: `#sms-gateway` `#android-modem` `#http-api`
 
-### [nilbuild/slim](https://github.com/nilbuild/slim)
-- **What it does**: Secure local networking CLI that creates instant public URLs and tunnels for localhost development servers.
-- **Primary Stack**: `Go`
-- **Stars**: ⭐ 2,125
-- **Tags**: `#localhost-tunnel` `#public-url` `#ngrok-alt`
+### [jedisct1/dsvpn](https://github.com/jedisct1/dsvpn)
+- **What it does**: Minimalist, dead-simple point-to-point VPN protocol and client designed to traverse restrictive firewalls.
+- **Primary Stack**: `C`
+- **Stars**: ⭐ 5,817
+- **Tags**: `#dead-simple-vpn` `#tcp-udp-vpn` `#c-networking`
 
 ### [anmolkapil/plexo](https://github.com/anmolkapil/plexo)
 - **What it does**: Cross-platform download accelerator that pools multiple network adapters and connections concurrently.
 - **Primary Stack**: `TypeScript`
 - **Stars**: ⭐ 4,451
 - **Tags**: `#networking` `#download-accelerator` `#bandwidth-bonding`
+
+### [nilbuild/slim](https://github.com/nilbuild/slim)
+- **What it does**: Secure local networking CLI that creates instant public URLs and tunnels for localhost development servers.
+- **Primary Stack**: `Go`
+- **Stars**: ⭐ 2,125
+- **Tags**: `#localhost-tunnel` `#public-url` `#ngrok-alt`
 

@@ -55,6 +55,43 @@
     "node_id": "R_kgDOP_gcWw"
   },
   {
+    "full_name": "morluto/rea",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Autonomous agentic reverse-engineering tool automating decompilation and static binary analysis.",
+    "html_url": "https://github.com/morluto/rea",
+    "stars": 274580,
+    "language": "TypeScript",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "binary-analysis",
+      "claude-code",
+      "cli",
+      "codex",
+      "cordis",
+      "decompiler",
+      "developer-tools",
+      "dsh",
+      "dsh-plugin",
+      "ghidra",
+      "hopper",
+      "llm",
+      "mcp",
+      "model-context-protocol",
+      "rea",
+      "reverse-engineering",
+      "static-analysis",
+      "touhou"
+    ],
+    "tags": [
+      "reverse-engineering",
+      "agent-skills",
+      "binary-analysis"
+    ],
+    "node_id": "R_kgDOSB6hVQ"
+  },
+  {
     "full_name": "DigitalPlatDev/FreeDomain",
     "category_id": "12-Curated-Lists-APIs",
     "category_title": "Curated Resources, Free APIs & Directory Lists",
@@ -133,6 +170,43 @@
       "comfyui"
     ],
     "node_id": "R_kgDOIygeJg"
+  },
+  {
+    "full_name": "Graphify-Labs/graphify",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Deterministic code graph engine converting repositories and docs into queryable AST Leiden knowledge graphs.",
+    "html_url": "https://github.com/Graphify-Labs/graphify",
+    "stars": 126968,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "antigravity",
+      "ast",
+      "claude-code",
+      "code-analysis",
+      "code-search",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "gemini",
+      "graphify",
+      "graphrag",
+      "knowledge-graph",
+      "leiden",
+      "llm",
+      "mcp",
+      "openclaw",
+      "rag",
+      "skills",
+      "tree-sitter"
+    ],
+    "tags": [
+      "code-graph",
+      "knowledge-graph",
+      "ast-analysis"
+    ],
+    "node_id": "R_kgDOR4-pDw"
   },
   {
     "full_name": "browser-use/browser-use",
@@ -235,6 +309,22 @@
     "node_id": "R_kgDOPng1Jw"
   },
   {
+    "full_name": "odysseus-dev/odysseus",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Privacy-centric self-hosted AI workspace providing private document indexing and collaborative models.",
+    "html_url": "https://github.com/odysseus-dev/odysseus",
+    "stars": 93631,
+    "language": "Python",
+    "topics": [],
+    "tags": [
+      "self-hosted",
+      "ai-workspace",
+      "privacy"
+    ],
+    "node_id": "R_kgDOStCJPg"
+  },
+  {
     "full_name": "D4Vinci/Scrapling",
     "category_id": "07-Web-Scraping-Automation",
     "category_title": "Web Scraping, Headless Browsers & Automation",
@@ -287,6 +377,68 @@
       "prompts"
     ],
     "node_id": "R_kgDOQWgufQ"
+  },
+  {
+    "full_name": "debpalash/VoiceStudio",
+    "category_id": "04-Speech-Voice-Audio-AI",
+    "category_title": "Speech, Voice & Audio AI",
+    "one_line_description": "Self-hosted ElevenLabs alternative for voice cloning, dubbing, TTS, and transcription across 646 languages.",
+    "html_url": "https://github.com/debpalash/VoiceStudio",
+    "stars": 69386,
+    "language": "Python",
+    "topics": [
+      "ai",
+      "audiobook",
+      "cuda",
+      "dubbing",
+      "elevenlabs-alternative",
+      "huggingface",
+      "local-first",
+      "mlx",
+      "omnivoice-studio",
+      "speech-to-text",
+      "tauri",
+      "text-to-speech",
+      "transcription",
+      "translate",
+      "tts",
+      "voice-ai",
+      "voice-cloning",
+      "voice-generation",
+      "voicestudio",
+      "workflow"
+    ],
+    "tags": [
+      "voice-cloning",
+      "elevenlabs-alt",
+      "speech-studio",
+      "local-ai"
+    ],
+    "node_id": "R_kgDOR-gPKw"
+  },
+  {
+    "full_name": "storytold/photocraft",
+    "category_id": "05-Vision-3D-Creative-Media",
+    "category_title": "Vision, 3D & Creative Media AI",
+    "one_line_description": "Open-source raster and vector photo editing suite written from scratch in pure Rust.",
+    "html_url": "https://github.com/storytold/photocraft",
+    "stars": 63627,
+    "language": "Rust",
+    "topics": [
+      "art",
+      "image-editing",
+      "image-editing-software",
+      "image-editor",
+      "images",
+      "photo-editing",
+      "rust"
+    ],
+    "tags": [
+      "photo-editor",
+      "rust",
+      "graphics"
+    ],
+    "node_id": "R_kgDOU1UDDw"
   },
   {
     "full_name": "pi-hole/pi-hole",
@@ -372,6 +524,35 @@
     "node_id": "R_kgDOQ536sA"
   },
   {
+    "full_name": "tinyhumansai/openhuman",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Ultralight, cost-efficient Rust agent harness capable of hosting 500+ autonomous agents on minimal VPS hardware.",
+    "html_url": "https://github.com/tinyhumansai/openhuman",
+    "stars": 42086,
+    "language": "Rust",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "ai-assistant",
+      "desktop",
+      "llm",
+      "local-first",
+      "mcp",
+      "personal-ai",
+      "privacy",
+      "rust",
+      "second-brain",
+      "tauri"
+    ],
+    "tags": [
+      "agent-harness",
+      "rust",
+      "local-first"
+    ],
+    "node_id": "R_kgDORTXxrg"
+  },
+  {
     "full_name": "microsoft/BitNet",
     "category_id": "02-Foundation-Models-Inference",
     "category_title": "Foundation Models & Inference Engines",
@@ -412,32 +593,34 @@
     "node_id": "R_kgDOP_tNCg"
   },
   {
-    "full_name": "IceWhaleTech/CasaOS",
-    "category_id": "09-Networking-Infrastructure-SelfHosted",
-    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
-    "one_line_description": "Elegant, community-driven personal cloud operating system for easily managing Docker containers on home servers.",
-    "html_url": "https://github.com/IceWhaleTech/CasaOS",
-    "stars": 37315,
-    "language": "Go",
+    "full_name": "VectifyAI/PageIndex",
+    "category_id": "03-RAG-Search-Document-AI",
+    "category_title": "RAG, Search & Document Intelligence",
+    "one_line_description": "Vectorless document indexing system enabling deep reasoning-based retrieval without vector chunking.",
+    "html_url": "https://github.com/VectifyAI/PageIndex",
+    "stars": 39146,
+    "language": "Python",
     "topics": [
-      "casaos",
-      "docker",
-      "golang",
-      "home-automation",
-      "home-cloud",
-      "home-server",
-      "iot",
-      "raspberry",
-      "self-hosted",
-      "vuejs"
+      "agentic-ai",
+      "agents",
+      "ai",
+      "ai-agents",
+      "context-engineering",
+      "information-retrieval",
+      "llm",
+      "rag",
+      "reasoning",
+      "retrieval",
+      "retrieval-augmented-generation",
+      "vector-database"
     ],
     "tags": [
-      "personal-cloud",
-      "docker-manager",
-      "home-server",
-      "casaos"
+      "vectorless-rag",
+      "document-index",
+      "reasoning",
+      "retrieval"
     ],
-    "node_id": "R_kgDOGHarog"
+    "node_id": "R_kgDOOSIGEQ"
   },
   {
     "full_name": "AdguardTeam/AdGuardHome",
@@ -468,6 +651,34 @@
     "node_id": "MDEwOlJlcG9zaXRvcnk2MjcxMjg5OQ=="
   },
   {
+    "full_name": "IceWhaleTech/CasaOS",
+    "category_id": "09-Networking-Infrastructure-SelfHosted",
+    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
+    "one_line_description": "Elegant, community-driven personal cloud operating system for easily managing Docker containers on home servers.",
+    "html_url": "https://github.com/IceWhaleTech/CasaOS",
+    "stars": 37315,
+    "language": "Go",
+    "topics": [
+      "casaos",
+      "docker",
+      "golang",
+      "home-automation",
+      "home-cloud",
+      "home-server",
+      "iot",
+      "raspberry",
+      "self-hosted",
+      "vuejs"
+    ],
+    "tags": [
+      "personal-cloud",
+      "docker-manager",
+      "home-server",
+      "casaos"
+    ],
+    "node_id": "R_kgDOGHarog"
+  },
+  {
     "full_name": "GorvGoyl/Clone-Wars",
     "category_id": "12-Curated-Lists-APIs",
     "category_title": "Curated Resources, Free APIs & Directory Lists",
@@ -492,36 +703,6 @@
       "fullstack"
     ],
     "node_id": "MDEwOlJlcG9zaXRvcnkzMTc4MzYyNDg="
-  },
-  {
-    "full_name": "VectifyAI/PageIndex",
-    "category_id": "03-RAG-Search-Document-AI",
-    "category_title": "RAG, Search & Document Intelligence",
-    "one_line_description": "Vectorless document indexing system enabling deep reasoning-based retrieval without vector chunking.",
-    "html_url": "https://github.com/VectifyAI/PageIndex",
-    "stars": 39146,
-    "language": "Python",
-    "topics": [
-      "agentic-ai",
-      "agents",
-      "ai",
-      "ai-agents",
-      "context-engineering",
-      "information-retrieval",
-      "llm",
-      "rag",
-      "reasoning",
-      "retrieval",
-      "retrieval-augmented-generation",
-      "vector-database"
-    ],
-    "tags": [
-      "vectorless-rag",
-      "document-index",
-      "reasoning",
-      "retrieval"
-    ],
-    "node_id": "R_kgDOOSIGEQ"
   },
   {
     "full_name": "binwiederhier/ntfy",
@@ -564,6 +745,130 @@
       "google"
     ],
     "node_id": "R_kgDOL1Au9w"
+  },
+  {
+    "full_name": "webadderallorg/Recordly",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Cross-platform screen recorder that produces polished demo videos with dynamic zooms without post-editing.",
+    "html_url": "https://github.com/webadderallorg/Recordly",
+    "stars": 33903,
+    "language": "TypeScript",
+    "topics": [
+      "electron",
+      "free",
+      "linux",
+      "macos",
+      "open-source",
+      "screen-recorder",
+      "screen-studio",
+      "windows"
+    ],
+    "tags": [
+      "screen-recorder",
+      "auto-zoom",
+      "desktop-app"
+    ],
+    "node_id": "R_kgDORlpVZA"
+  },
+  {
+    "full_name": "NandhaKishorM/laya",
+    "category_id": "02-Foundation-Models-Inference",
+    "category_title": "Foundation Models & Inference Engines",
+    "one_line_description": "Non-autoregressive System 1 decision engine executing typed choices and scores in a single forward pass.",
+    "html_url": "https://github.com/NandhaKishorM/laya",
+    "stars": 33068,
+    "language": "Python",
+    "topics": [
+      "calibration",
+      "classification",
+      "decision-model",
+      "huggingface",
+      "jev",
+      "modernbert",
+      "multilingual",
+      "nlp",
+      "python",
+      "pytorch",
+      "routing",
+      "typed-decisions",
+      "zero-shot"
+    ],
+    "tags": [
+      "system-1",
+      "decision-engine",
+      "fast-inference"
+    ],
+    "node_id": "R_kgDOUfqq7Q"
+  },
+  {
+    "full_name": "ComposioHQ/composio",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Unified tool orchestration platform and SDK providing 1,000+ app integrations for AI agents.",
+    "html_url": "https://github.com/ComposioHQ/composio",
+    "stars": 30579,
+    "language": "TypeScript",
+    "topics": [
+      "agentic-ai",
+      "agents",
+      "ai",
+      "ai-agents",
+      "aiagents",
+      "developer-tools",
+      "function-calling",
+      "gpt-4",
+      "javascript",
+      "js",
+      "llm",
+      "llmops",
+      "mcp",
+      "python",
+      "remote-mcp-server",
+      "sse",
+      "typescript"
+    ],
+    "tags": [
+      "tool-orchestration",
+      "mcp",
+      "integrations"
+    ],
+    "node_id": "R_kgDOLW_YDA"
+  },
+  {
+    "full_name": "vxcontrol/pentagi",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Fully autonomous multi-agent offensive security system for end-to-end penetration testing.",
+    "html_url": "https://github.com/vxcontrol/pentagi",
+    "stars": 30529,
+    "language": "Go",
+    "topics": [
+      "ai-agents",
+      "ai-security-tool",
+      "anthropic",
+      "autonomous-agents",
+      "golang",
+      "gpt",
+      "graphql",
+      "multi-agent-system",
+      "offensive-security",
+      "open-source",
+      "openai",
+      "penetration-testing",
+      "penetration-testing-tools",
+      "react",
+      "security-automation",
+      "security-testing",
+      "security-tools",
+      "self-hosted"
+    ],
+    "tags": [
+      "ai-agents",
+      "pentesting",
+      "autonomous-security"
+    ],
+    "node_id": "R_kgDONmu-ag"
   },
   {
     "full_name": "modular/modular",
@@ -629,6 +934,30 @@
     "node_id": "R_kgDOOpEY6A"
   },
   {
+    "full_name": "karakeep-app/karakeep",
+    "category_id": "09-Networking-Infrastructure-SelfHosted",
+    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
+    "one_line_description": "Self-hosted bookmarking and read-it-later application featuring automated AI categorization and full-text search.",
+    "html_url": "https://github.com/karakeep-app/karakeep",
+    "stars": 29694,
+    "language": "TypeScript",
+    "topics": [
+      "bookmark-manager",
+      "bookmarks",
+      "bookmarks-manager",
+      "nextjs",
+      "react-native",
+      "read-it-later",
+      "self-hosted"
+    ],
+    "tags": [
+      "bookmark-manager",
+      "read-it-later",
+      "ai-tagging"
+    ],
+    "node_id": "R_kgDOLOre2w"
+  },
+  {
     "full_name": "alibaba/page-agent",
     "category_id": "01-AI-Agents-Frameworks",
     "category_title": "AI Agents & Autonomous Frameworks",
@@ -655,53 +984,60 @@
     "node_id": "R_kgDOP1PUAQ"
   },
   {
-    "full_name": "karakeep-app/karakeep",
-    "category_id": "09-Networking-Infrastructure-SelfHosted",
-    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
-    "one_line_description": "Self-hosted bookmarking and read-it-later application featuring automated AI categorization and full-text search.",
-    "html_url": "https://github.com/karakeep-app/karakeep",
-    "stars": 29694,
-    "language": "TypeScript",
+    "full_name": "trufflesecurity/trufflehog",
+    "category_id": "10-Security-Hardware-Experiments",
+    "category_title": "Security, Hardware & Spatial Experiments",
+    "one_line_description": "High-performance leaked credential and secrets scanner with real-time verification against remote APIs.",
+    "html_url": "https://github.com/trufflesecurity/trufflehog",
+    "stars": 28530,
+    "language": "Go",
     "topics": [
-      "bookmark-manager",
-      "bookmarks",
-      "bookmarks-manager",
-      "nextjs",
-      "react-native",
-      "read-it-later",
-      "self-hosted"
+      "credentials",
+      "devsecops",
+      "dynamic-analysis",
+      "precommit",
+      "scanning",
+      "secret",
+      "secret-management",
+      "secrets",
+      "security",
+      "security-tools",
+      "trufflehog",
+      "verification"
     ],
     "tags": [
-      "bookmark-manager",
-      "read-it-later",
-      "ai-tagging"
+      "secret-scanner",
+      "devsecops",
+      "credential-security"
     ],
-    "node_id": "R_kgDOLOre2w"
+    "node_id": "MDEwOlJlcG9zaXRvcnk3NzcyNjE3Nw=="
   },
   {
-    "full_name": "webadderallorg/Recordly",
-    "category_id": "08-Developer-Tools-CLI",
-    "category_title": "Developer Power Tools, CLI & Media Workflows",
-    "one_line_description": "Cross-platform screen recorder that produces polished demo videos with dynamic zooms without post-editing.",
-    "html_url": "https://github.com/webadderallorg/Recordly",
-    "stars": 33903,
-    "language": "TypeScript",
+    "full_name": "floci-io/floci",
+    "category_id": "09-Networking-Infrastructure-SelfHosted",
+    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
+    "one_line_description": "Lightweight, always-free local AWS cloud emulator serving as a drop-in alternative to LocalStack.",
+    "html_url": "https://github.com/floci-io/floci",
+    "stars": 26853,
+    "language": "Java",
     "topics": [
-      "electron",
-      "free",
-      "linux",
-      "macos",
-      "open-source",
-      "screen-recorder",
-      "screen-studio",
-      "windows"
+      "aws",
+      "aws-emulation",
+      "devops",
+      "docker",
+      "ec2",
+      "ecs",
+      "localstack",
+      "s3",
+      "sqs",
+      "testcontainers"
     ],
     "tags": [
-      "screen-recorder",
-      "auto-zoom",
-      "desktop-app"
+      "aws-emulator",
+      "localstack-alt",
+      "cloud-testing"
     ],
-    "node_id": "R_kgDORlpVZA"
+    "node_id": "R_kgDORSvIXA"
   },
   {
     "full_name": "enescingoz/awesome-n8n-templates",
@@ -737,6 +1073,31 @@
     "node_id": "R_kgDOOmy-aA"
   },
   {
+    "full_name": "SYSTRAN/faster-whisper",
+    "category_id": "04-Speech-Voice-Audio-AI",
+    "category_title": "Speech, Voice & Audio AI",
+    "one_line_description": "Reimplementation of OpenAI's Whisper speech-to-text using CTranslate2, delivering 4x speedups.",
+    "html_url": "https://github.com/SYSTRAN/faster-whisper",
+    "stars": 25883,
+    "language": "Python",
+    "topics": [
+      "deep-learning",
+      "inference",
+      "openai",
+      "quantization",
+      "speech-recognition",
+      "speech-to-text",
+      "transformer",
+      "whisper"
+    ],
+    "tags": [
+      "speech-to-text",
+      "ctranslate2",
+      "whisper"
+    ],
+    "node_id": "R_kgDOI8jj-Q"
+  },
+  {
     "full_name": "karpathy/llm-council",
     "category_id": "01-AI-Agents-Frameworks",
     "category_title": "AI Agents & Autonomous Frameworks",
@@ -752,71 +1113,6 @@
       "debate"
     ],
     "node_id": "R_kgDOQbGXUg"
-  },
-  {
-    "full_name": "debpalash/VoiceStudio",
-    "category_id": "04-Speech-Voice-Audio-AI",
-    "category_title": "Speech, Voice & Audio AI",
-    "one_line_description": "Self-hosted ElevenLabs alternative for voice cloning, dubbing, TTS, and transcription across 646 languages.",
-    "html_url": "https://github.com/debpalash/VoiceStudio",
-    "stars": 69386,
-    "language": "Python",
-    "topics": [
-      "ai",
-      "audiobook",
-      "cuda",
-      "dubbing",
-      "elevenlabs-alternative",
-      "huggingface",
-      "local-first",
-      "mlx",
-      "omnivoice-studio",
-      "speech-to-text",
-      "tauri",
-      "text-to-speech",
-      "transcription",
-      "translate",
-      "tts",
-      "voice-ai",
-      "voice-cloning",
-      "voice-generation",
-      "voicestudio",
-      "workflow"
-    ],
-    "tags": [
-      "voice-cloning",
-      "elevenlabs-alt",
-      "speech-studio",
-      "local-ai"
-    ],
-    "node_id": "R_kgDOR-gPKw"
-  },
-  {
-    "full_name": "floci-io/floci",
-    "category_id": "09-Networking-Infrastructure-SelfHosted",
-    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
-    "one_line_description": "Lightweight, always-free local AWS cloud emulator serving as a drop-in alternative to LocalStack.",
-    "html_url": "https://github.com/floci-io/floci",
-    "stars": 26853,
-    "language": "Java",
-    "topics": [
-      "aws",
-      "aws-emulation",
-      "devops",
-      "docker",
-      "ec2",
-      "ecs",
-      "localstack",
-      "s3",
-      "sqs",
-      "testcontainers"
-    ],
-    "tags": [
-      "aws-emulator",
-      "localstack-alt",
-      "cloud-testing"
-    ],
-    "node_id": "R_kgDORSvIXA"
   },
   {
     "full_name": "graphdeco-inria/gaussian-splatting",
@@ -837,6 +1133,37 @@
       "radiance-fields"
     ],
     "node_id": "R_kgDOJ3XBig"
+  },
+  {
+    "full_name": "knadh/listmonk",
+    "category_id": "09-Networking-Infrastructure-SelfHosted",
+    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
+    "one_line_description": "High-performance single-binary newsletter and transactional mailing list manager powered by PostgreSQL.",
+    "html_url": "https://github.com/knadh/listmonk",
+    "stars": 23799,
+    "language": "Go",
+    "topics": [
+      "campaign",
+      "campaign-management",
+      "email-marketing",
+      "email-subscription",
+      "listmonk",
+      "mailing-list",
+      "newsletter",
+      "newsletter-management",
+      "newsletter-software",
+      "self-hosted",
+      "sms-gateway",
+      "smtp",
+      "transactional-emails"
+    ],
+    "tags": [
+      "newsletter-manager",
+      "mailing-list",
+      "single-binary",
+      "go"
+    ],
+    "node_id": "MDEwOlJlcG9zaXRvcnkxOTM4MzMzMDc="
   },
   {
     "full_name": "serengil/deepface",
@@ -873,35 +1200,20 @@
     "node_id": "MDEwOlJlcG9zaXRvcnkyMzkyMDE1NjU="
   },
   {
-    "full_name": "knadh/listmonk",
-    "category_id": "09-Networking-Infrastructure-SelfHosted",
-    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
-    "one_line_description": "High-performance single-binary newsletter and transactional mailing list manager powered by PostgreSQL.",
-    "html_url": "https://github.com/knadh/listmonk",
-    "stars": 23799,
-    "language": "Go",
-    "topics": [
-      "campaign",
-      "campaign-management",
-      "email-marketing",
-      "email-subscription",
-      "listmonk",
-      "mailing-list",
-      "newsletter",
-      "newsletter-management",
-      "newsletter-software",
-      "self-hosted",
-      "sms-gateway",
-      "smtp",
-      "transactional-emails"
-    ],
+    "full_name": "browser-use/jev-ultrafast",
+    "category_id": "07-Web-Scraping-Automation",
+    "category_title": "Web Scraping, Headless Browsers & Automation",
+    "one_line_description": "Ultralight, low-latency web automation agent optimized for high-throughput headless browser operations.",
+    "html_url": "https://github.com/browser-use/jev-ultrafast",
+    "stars": 23029,
+    "language": "Python",
+    "topics": [],
     "tags": [
-      "newsletter-manager",
-      "mailing-list",
-      "single-binary",
-      "go"
+      "web-agent",
+      "browser-automation",
+      "headless"
     ],
-    "node_id": "MDEwOlJlcG9zaXRvcnkxOTM4MzMzMDc="
+    "node_id": "R_kgDOUeBQeg"
   },
   {
     "full_name": "1jehuang/jcode",
@@ -934,26 +1246,40 @@
     "node_id": "R_kgDOQz8JRg"
   },
   {
-    "full_name": "xming521/WeClone",
-    "category_id": "05-Vision-3D-Creative-Media",
-    "category_title": "Vision, 3D & Creative Media AI",
-    "one_line_description": "End-to-end framework to fine-tune personal AI avatars and digital twins from exported chat histories.",
-    "html_url": "https://github.com/xming521/WeClone",
-    "stars": 18300,
+    "full_name": "HunxByts/GhostTrack",
+    "category_id": "10-Security-Hardware-Experiments",
+    "category_title": "Security, Hardware & Spatial Experiments",
+    "one_line_description": "Lightweight OSINT and mobile geolocation tracker leveraging phone numbers and IP coordinates.",
+    "html_url": "https://github.com/HunxByts/GhostTrack",
+    "stars": 18983,
     "language": "Python",
     "topics": [
-      "chat-history",
-      "digital-avatar",
-      "llm",
-      "qwen",
-      "telegram"
+      "cybersecurity",
+      "fyp",
+      "hacking",
+      "hacking-tool",
+      "indonesia",
+      "information",
+      "information-gathering",
+      "ip-geolocation",
+      "linux",
+      "osint",
+      "osint-python",
+      "osint-tool",
+      "pentesting",
+      "phone-number",
+      "python",
+      "python-hacking",
+      "termux",
+      "termux-hacks",
+      "termux-tool"
     ],
     "tags": [
-      "digital-avatar",
-      "chat-fine-tuning",
-      "clone"
+      "osint",
+      "security",
+      "geolocation"
     ],
-    "node_id": "R_kgDOLL5ypw"
+    "node_id": "R_kgDOJXFz5Q"
   },
   {
     "full_name": "microsoft/agent-lightning",
@@ -979,6 +1305,28 @@
     "node_id": "R_kgDOO9oTuQ"
   },
   {
+    "full_name": "xming521/WeClone",
+    "category_id": "05-Vision-3D-Creative-Media",
+    "category_title": "Vision, 3D & Creative Media AI",
+    "one_line_description": "End-to-end framework to fine-tune personal AI avatars and digital twins from exported chat histories.",
+    "html_url": "https://github.com/xming521/WeClone",
+    "stars": 18300,
+    "language": "Python",
+    "topics": [
+      "chat-history",
+      "digital-avatar",
+      "llm",
+      "qwen",
+      "telegram"
+    ],
+    "tags": [
+      "digital-avatar",
+      "chat-fine-tuning",
+      "clone"
+    ],
+    "node_id": "R_kgDOLL5ypw"
+  },
+  {
     "full_name": "louis-e/arnis",
     "category_id": "10-Security-Hardware-Experiments",
     "category_title": "Security, Hardware & Spatial Experiments",
@@ -1002,6 +1350,29 @@
       "rust"
     ],
     "node_id": "R_kgDOH-ObJw"
+  },
+  {
+    "full_name": "latent-spaces/brag",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "CLI tool that turns newly built codebases into shareable motion demo videos with a single prompt.",
+    "html_url": "https://github.com/latent-spaces/brag",
+    "stars": 16171,
+    "language": "Python",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-skills",
+      "hyperframes",
+      "launch-video",
+      "video-generation"
+    ],
+    "tags": [
+      "demo-generator",
+      "claude-code",
+      "video-cli"
+    ],
+    "node_id": "R_kgDOS8p5sw"
   },
   {
     "full_name": "rmyndharis/OpenWA",
@@ -1050,6 +1421,70 @@
       "media-hub"
     ],
     "node_id": "MDEwOlJlcG9zaXRvcnkxMzYwMjM3NDc="
+  },
+  {
+    "full_name": "storytold/pdfcraft",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Scratch-built high-performance PDF reader, editor, and manipulator developed in pure Rust.",
+    "html_url": "https://github.com/storytold/pdfcraft",
+    "stars": 14517,
+    "language": "Rust",
+    "topics": [
+      "document-processing",
+      "documents",
+      "pdf",
+      "pdf-generation",
+      "pdf-processing",
+      "pdf-tools",
+      "pdf-viewer",
+      "rust"
+    ],
+    "tags": [
+      "pdf-editor",
+      "rust",
+      "document-tools"
+    ],
+    "node_id": "R_kgDOU1UaEg"
+  },
+  {
+    "full_name": "storytold/filmcraft",
+    "category_id": "05-Vision-3D-Creative-Media",
+    "category_title": "Vision, 3D & Creative Media AI",
+    "one_line_description": "Clean-room, non-linear video editing studio written entirely from scratch in pure Rust.",
+    "html_url": "https://github.com/storytold/filmcraft",
+    "stars": 13913,
+    "language": "Rust",
+    "topics": [
+      "art",
+      "rust",
+      "video",
+      "video-editing",
+      "video-editor",
+      "video-processing"
+    ],
+    "tags": [
+      "video-editor",
+      "rust",
+      "creative-media"
+    ],
+    "node_id": "R_kgDOU1UwWQ"
+  },
+  {
+    "full_name": "storytold/wordcraft",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Fast, lightweight clean-room reimplementation of Microsoft Word built from scratch in pure Rust.",
+    "html_url": "https://github.com/storytold/wordcraft",
+    "stars": 13267,
+    "language": "Rust",
+    "topics": [],
+    "tags": [
+      "word-processor",
+      "rust",
+      "desktop-app"
+    ],
+    "node_id": "R_kgDOU_PZLA"
   },
   {
     "full_name": "abus-aikorea/voice-pro",
@@ -1125,6 +1560,28 @@
     "node_id": "R_kgDOQdV8Sw"
   },
   {
+    "full_name": "google/artemis",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Google's framework translating natural-language instructions into reliable end-to-end Android automation.",
+    "html_url": "https://github.com/google/artemis",
+    "stars": 11913,
+    "language": "Python",
+    "topics": [
+      "ai-agents",
+      "android",
+      "google",
+      "test-automation",
+      "testing"
+    ],
+    "tags": [
+      "android-automation",
+      "mobile-agents",
+      "benchmarks"
+    ],
+    "node_id": "R_kgDOT3oQWg"
+  },
+  {
     "full_name": "jo-inc/camofox-browser",
     "category_id": "07-Web-Scraping-Automation",
     "category_title": "Web Scraping, Headless Browsers & Automation",
@@ -1156,6 +1613,22 @@
       "stealth"
     ],
     "node_id": "R_kgDORBW6qA"
+  },
+  {
+    "full_name": "LaurieWired/GhidraMCP",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Model Context Protocol server connecting LLMs directly to Ghidra for interactive reverse engineering.",
+    "html_url": "https://github.com/LaurieWired/GhidraMCP",
+    "stars": 11293,
+    "language": "Java",
+    "topics": [],
+    "tags": [
+      "mcp-server",
+      "ghidra",
+      "reverse-engineering"
+    ],
+    "node_id": "R_kgDOONK_fA"
   },
   {
     "full_name": "pinchtab/pinchtab",
@@ -1209,32 +1682,6 @@
     "node_id": "R_kgDOSrFfGQ"
   },
   {
-    "full_name": "marcelscruz/public-apis",
-    "category_id": "12-Curated-Lists-APIs",
-    "category_title": "Curated Resources, Free APIs & Directory Lists",
-    "one_line_description": "Community-maintained collection of reliable public APIs with rate limits and authentication breakdowns.",
-    "html_url": "https://github.com/marcelscruz/public-apis",
-    "stars": 9582,
-    "language": "JavaScript",
-    "topics": [
-      "apis",
-      "awesome",
-      "awesome-list",
-      "hacktoberfest",
-      "lists",
-      "open-source",
-      "public-api",
-      "public-apis",
-      "resources"
-    ],
-    "tags": [
-      "developer-apis",
-      "public-apis",
-      "curated-list"
-    ],
-    "node_id": "R_kgDOHUPW-g"
-  },
-  {
     "full_name": "ronitsingh10/FineTune",
     "category_id": "04-Speech-Voice-Audio-AI",
     "category_title": "Speech, Voice & Audio AI",
@@ -1266,6 +1713,48 @@
       "soundsource-alt"
     ],
     "node_id": "R_kgDOQ8WmBw"
+  },
+  {
+    "full_name": "marcelscruz/public-apis",
+    "category_id": "12-Curated-Lists-APIs",
+    "category_title": "Curated Resources, Free APIs & Directory Lists",
+    "one_line_description": "Community-maintained collection of reliable public APIs with rate limits and authentication breakdowns.",
+    "html_url": "https://github.com/marcelscruz/public-apis",
+    "stars": 9582,
+    "language": "JavaScript",
+    "topics": [
+      "apis",
+      "awesome",
+      "awesome-list",
+      "hacktoberfest",
+      "lists",
+      "open-source",
+      "public-api",
+      "public-apis",
+      "resources"
+    ],
+    "tags": [
+      "developer-apis",
+      "public-apis",
+      "curated-list"
+    ],
+    "node_id": "R_kgDOHUPW-g"
+  },
+  {
+    "full_name": "meituan-longcat/LongCat-Video",
+    "category_id": "05-Vision-3D-Creative-Media",
+    "category_title": "Vision, 3D & Creative Media AI",
+    "one_line_description": "Multi-turn conversational avatar and video generation system designed for expressive long-context animations.",
+    "html_url": "https://github.com/meituan-longcat/LongCat-Video",
+    "stars": 9187,
+    "language": "Python",
+    "topics": [],
+    "tags": [
+      "avatar-generation",
+      "video-synthesis",
+      "meituan"
+    ],
+    "node_id": "R_kgDOQI1skA"
   },
   {
     "full_name": "everywall/ladder",
@@ -1321,20 +1810,43 @@
     "node_id": "R_kgDOPcM8RA"
   },
   {
-    "full_name": "meituan-longcat/LongCat-Video",
-    "category_id": "05-Vision-3D-Creative-Media",
-    "category_title": "Vision, 3D & Creative Media AI",
-    "one_line_description": "Multi-turn conversational avatar and video generation system designed for expressive long-context animations.",
-    "html_url": "https://github.com/meituan-longcat/LongCat-Video",
-    "stars": 9187,
-    "language": "Python",
+    "full_name": "mmccaff/PlacesToPostYourStartup",
+    "category_id": "12-Curated-Lists-APIs",
+    "category_title": "Curated Resources, Free APIs & Directory Lists",
+    "one_line_description": "Hand-curated directory of launch pads, communities, and portals to acquire early beta adopters.",
+    "html_url": "https://github.com/mmccaff/PlacesToPostYourStartup",
+    "stars": 8091,
+    "language": "Other",
+    "topics": [
+      "awesome",
+      "awesome-list",
+      "hacktoberfest",
+      "list",
+      "marketing",
+      "startups"
+    ],
+    "tags": [
+      "startup-launch",
+      "directories",
+      "growth"
+    ],
+    "node_id": "MDEwOlJlcG9zaXRvcnkxNjg5NDc3Mg=="
+  },
+  {
+    "full_name": "jakubkrehel/skills",
+    "category_id": "06-UI-UX-Animation-Frontend",
+    "category_title": "UI/UX, Animation & Frontend Systems",
+    "one_line_description": "Collection of agent skills and guidelines focused on building polished, accessible web interfaces.",
+    "html_url": "https://github.com/jakubkrehel/skills",
+    "stars": 7959,
+    "language": "Markdown",
     "topics": [],
     "tags": [
-      "avatar-generation",
-      "video-synthesis",
-      "meituan"
+      "agent-skills",
+      "ui-engineering",
+      "accessibility"
     ],
-    "node_id": "R_kgDOQI1skA"
+    "node_id": "R_kgDOTUP6_w"
   },
   {
     "full_name": "rorkai/App-Store-Connect-CLI",
@@ -1399,22 +1911,6 @@
     "node_id": "R_kgDOQ8TY_A"
   },
   {
-    "full_name": "jakubkrehel/skills",
-    "category_id": "06-UI-UX-Animation-Frontend",
-    "category_title": "UI/UX, Animation & Frontend Systems",
-    "one_line_description": "Collection of agent skills and guidelines focused on building polished, accessible web interfaces.",
-    "html_url": "https://github.com/jakubkrehel/skills",
-    "stars": 7959,
-    "language": "Markdown",
-    "topics": [],
-    "tags": [
-      "agent-skills",
-      "ui-engineering",
-      "accessibility"
-    ],
-    "node_id": "R_kgDOTUP6_w"
-  },
-  {
     "full_name": "truelockmc/streambert",
     "category_id": "08-Developer-Tools-CLI",
     "category_title": "Developer Power Tools, CLI & Media Workflows",
@@ -1463,25 +1959,53 @@
     "node_id": "R_kgDOQzoxTQ"
   },
   {
-    "full_name": "jedisct1/dsvpn",
+    "full_name": "NdoleStudio/httpsms",
     "category_id": "09-Networking-Infrastructure-SelfHosted",
     "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
-    "one_line_description": "Minimalist, dead-simple point-to-point VPN protocol and client designed to traverse restrictive firewalls.",
-    "html_url": "https://github.com/jedisct1/dsvpn",
-    "stars": 5817,
-    "language": "C",
+    "one_line_description": "Programmatic SMS gateway software turning Android smartphones into send/receive messaging hubs via HTTP.",
+    "html_url": "https://github.com/NdoleStudio/httpsms",
+    "stars": 6023,
+    "language": "Go",
     "topics": [
-      "privacy",
-      "reallysimple",
-      "simple",
-      "vpn"
+      "android-sms",
+      "android-sms-sender",
+      "httpsms",
+      "sms",
+      "sms-api",
+      "sms-gateway",
+      "sms-manager",
+      "sms-manager-api"
     ],
     "tags": [
-      "dead-simple-vpn",
-      "tcp-udp-vpn",
-      "c-networking"
+      "sms-gateway",
+      "android-modem",
+      "http-api"
     ],
-    "node_id": "MDEwOlJlcG9zaXRvcnkxOTc0MzI3NTg="
+    "node_id": "R_kgDOHajk3Q"
+  },
+  {
+    "full_name": "baairon/torlink",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Sleek terminal-based torrent search engine and streaming downloader with zero external dependencies.",
+    "html_url": "https://github.com/baairon/torlink",
+    "stars": 5924,
+    "language": "TypeScript",
+    "topics": [
+      "crossplatform",
+      "downloader",
+      "magnet-links",
+      "p2p",
+      "torrent",
+      "torrent-client",
+      "zero-configuration"
+    ],
+    "tags": [
+      "torrent-cli",
+      "terminal-downloader",
+      "stream-cli"
+    ],
+    "node_id": "R_kgDOTE-B0Q"
   },
   {
     "full_name": "dograh-hq/dograh",
@@ -1522,44 +2046,25 @@
     "node_id": "R_kgDOPsf3zQ"
   },
   {
-    "full_name": "baairon/torlink",
-    "category_id": "08-Developer-Tools-CLI",
-    "category_title": "Developer Power Tools, CLI & Media Workflows",
-    "one_line_description": "Sleek terminal-based torrent search engine and streaming downloader with zero external dependencies.",
-    "html_url": "https://github.com/baairon/torlink",
-    "stars": 5924,
-    "language": "TypeScript",
+    "full_name": "jedisct1/dsvpn",
+    "category_id": "09-Networking-Infrastructure-SelfHosted",
+    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
+    "one_line_description": "Minimalist, dead-simple point-to-point VPN protocol and client designed to traverse restrictive firewalls.",
+    "html_url": "https://github.com/jedisct1/dsvpn",
+    "stars": 5817,
+    "language": "C",
     "topics": [
-      "crossplatform",
-      "downloader",
-      "magnet-links",
-      "p2p",
-      "torrent",
-      "torrent-client",
-      "zero-configuration"
+      "privacy",
+      "reallysimple",
+      "simple",
+      "vpn"
     ],
     "tags": [
-      "torrent-cli",
-      "terminal-downloader",
-      "stream-cli"
+      "dead-simple-vpn",
+      "tcp-udp-vpn",
+      "c-networking"
     ],
-    "node_id": "R_kgDOTE-B0Q"
-  },
-  {
-    "full_name": "diffusionstudio/lottie",
-    "category_id": "05-Vision-3D-Creative-Media",
-    "category_title": "Vision, 3D & Creative Media AI",
-    "one_line_description": "Automation library for generating production-ready Lottie animations directly using AI coding tools.",
-    "html_url": "https://github.com/diffusionstudio/lottie",
-    "stars": 5587,
-    "language": "TypeScript",
-    "topics": [],
-    "tags": [
-      "lottie-animations",
-      "agent-tool",
-      "vector-motion"
-    ],
-    "node_id": "R_kgDOSxEm2Q"
+    "node_id": "MDEwOlJlcG9zaXRvcnkxOTc0MzI3NTg="
   },
   {
     "full_name": "maziyarpanahi/openmed",
@@ -1600,29 +2105,36 @@
     "node_id": "R_kgDOP8M_rg"
   },
   {
-    "full_name": "NdoleStudio/httpsms",
-    "category_id": "09-Networking-Infrastructure-SelfHosted",
-    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
-    "one_line_description": "Programmatic SMS gateway software turning Android smartphones into send/receive messaging hubs via HTTP.",
-    "html_url": "https://github.com/NdoleStudio/httpsms",
-    "stars": 6023,
-    "language": "Go",
-    "topics": [
-      "android-sms",
-      "android-sms-sender",
-      "httpsms",
-      "sms",
-      "sms-api",
-      "sms-gateway",
-      "sms-manager",
-      "sms-manager-api"
-    ],
+    "full_name": "diffusionstudio/lottie",
+    "category_id": "05-Vision-3D-Creative-Media",
+    "category_title": "Vision, 3D & Creative Media AI",
+    "one_line_description": "Automation library for generating production-ready Lottie animations directly using AI coding tools.",
+    "html_url": "https://github.com/diffusionstudio/lottie",
+    "stars": 5587,
+    "language": "TypeScript",
+    "topics": [],
     "tags": [
-      "sms-gateway",
-      "android-modem",
-      "http-api"
+      "lottie-animations",
+      "agent-tool",
+      "vector-motion"
     ],
-    "node_id": "R_kgDOHajk3Q"
+    "node_id": "R_kgDOSxEm2Q"
+  },
+  {
+    "full_name": "ShadowHackrs/gmail-account-creator",
+    "category_id": "07-Web-Scraping-Automation",
+    "category_title": "Web Scraping, Headless Browsers & Automation",
+    "one_line_description": "Automated bulk Gmail account creation tool with anti-fingerprinting and SMS verification bypass.",
+    "html_url": "https://github.com/ShadowHackrs/gmail-account-creator",
+    "stars": 5406,
+    "language": "Python",
+    "topics": [],
+    "tags": [
+      "account-creator",
+      "automation",
+      "anti-fingerprint"
+    ],
+    "node_id": "R_kgDOQ551ow"
   },
   {
     "full_name": "Augani/openreel-video",
@@ -1642,20 +2154,20 @@
     "node_id": "R_kgDOQ8v5GA"
   },
   {
-    "full_name": "ShadowHackrs/gmail-account-creator",
-    "category_id": "07-Web-Scraping-Automation",
-    "category_title": "Web Scraping, Headless Browsers & Automation",
-    "one_line_description": "Automated bulk Gmail account creation tool with anti-fingerprinting and SMS verification bypass.",
-    "html_url": "https://github.com/ShadowHackrs/gmail-account-creator",
-    "stars": 5406,
-    "language": "Python",
+    "full_name": "storytold/cadcraft",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Open-source AutoCAD-style 2D/3D computer-aided drafting and modeling application written in Rust.",
+    "html_url": "https://github.com/storytold/cadcraft",
+    "stars": 5184,
+    "language": "Rust",
     "topics": [],
     "tags": [
-      "account-creator",
-      "automation",
-      "anti-fingerprint"
+      "cad",
+      "rust",
+      "drafting"
     ],
-    "node_id": "R_kgDOQ551ow"
+    "node_id": "R_kgDOU_DMSg"
   },
   {
     "full_name": "OpenMOSS/MOSS-TTS-Nano",
@@ -1690,6 +2202,83 @@
     "node_id": "R_kgDOR_Oz7Q"
   },
   {
+    "full_name": "anmolkapil/plexo",
+    "category_id": "09-Networking-Infrastructure-SelfHosted",
+    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
+    "one_line_description": "Cross-platform download accelerator that pools multiple network adapters and connections concurrently.",
+    "html_url": "https://github.com/anmolkapil/plexo",
+    "stars": 4451,
+    "language": "TypeScript",
+    "topics": [
+      "bandwidth-aggregation",
+      "cross-platform",
+      "desktop-app",
+      "downloader",
+      "downloadmanager",
+      "linux",
+      "macos",
+      "multiconnection",
+      "parallel-downloads",
+      "windows"
+    ],
+    "tags": [
+      "networking",
+      "download-accelerator",
+      "bandwidth-bonding"
+    ],
+    "node_id": "R_kgDOUbsqXw"
+  },
+  {
+    "full_name": "open-free-llm-api/awesome-freellm-apis",
+    "category_id": "12-Curated-Lists-APIs",
+    "category_title": "Curated Resources, Free APIs & Directory Lists",
+    "one_line_description": "Curated directory of 134+ free LLM APIs and API keys spanning 40+ AI model providers.",
+    "html_url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+    "stars": 4261,
+    "language": "Other",
+    "topics": [
+      "free-llm-api",
+      "free-llm-models",
+      "free-llm-resources",
+      "free-models",
+      "freellm",
+      "freellmapi"
+    ],
+    "tags": [
+      "free-llm-apis",
+      "api-keys",
+      "ai-endpoints"
+    ],
+    "node_id": "R_kgDOSZhniQ"
+  },
+  {
+    "full_name": "martin-olivier/airgorah",
+    "category_id": "10-Security-Hardware-Experiments",
+    "category_title": "Security, Hardware & Spatial Experiments",
+    "one_line_description": "Modern Rust-based terminal tool for Wi-Fi security auditing, rogue AP detection, and packet inspection.",
+    "html_url": "https://github.com/martin-olivier/airgorah",
+    "stars": 4233,
+    "language": "Rust",
+    "topics": [
+      "aircrack-ng",
+      "gui",
+      "kali",
+      "linux-app",
+      "security",
+      "security-audit",
+      "wifi",
+      "wifi-security",
+      "wireless"
+    ],
+    "tags": [
+      "wifi-security",
+      "auditing",
+      "rust-security",
+      "deauth"
+    ],
+    "node_id": "R_kgDOIGVm7g"
+  },
+  {
     "full_name": "stemdeckapp/stemdeck",
     "category_id": "04-Speech-Voice-Audio-AI",
     "category_title": "Speech, Voice & Audio AI",
@@ -1706,21 +2295,20 @@
     "node_id": "R_kgDOSTCUdQ"
   },
   {
-    "full_name": "EverMind-AI/MSA",
-    "category_id": "02-Foundation-Models-Inference",
-    "category_title": "Foundation Models & Inference Engines",
-    "one_line_description": "Memory Sparse Attention framework providing scalable, trainable latent memory for 100M-token contexts.",
-    "html_url": "https://github.com/EverMind-AI/MSA",
-    "stars": 3518,
-    "language": "Python",
+    "full_name": "jakubkrehel/make-interfaces-feel-better",
+    "category_id": "06-UI-UX-Animation-Frontend",
+    "category_title": "UI/UX, Animation & Frontend Systems",
+    "one_line_description": "Actionable design engineering principles and agent rules to elevate tactile feel, transitions, and micro-interactions.",
+    "html_url": "https://github.com/jakubkrehel/make-interfaces-feel-better",
+    "stars": 3681,
+    "language": "Markdown",
     "topics": [],
     "tags": [
-      "sparse-attention",
-      "long-context",
-      "latent-memory",
-      "pytorch"
+      "interface-feel",
+      "design-engineering",
+      "micro-interactions"
     ],
-    "node_id": "R_kgDOQLV9ag"
+    "node_id": "R_kgDORlqpNQ"
   },
   {
     "full_name": "HanaokaYuzu/Gemini-API",
@@ -1755,47 +2343,37 @@
     "node_id": "R_kgDOLQyoTA"
   },
   {
-    "full_name": "jakubkrehel/make-interfaces-feel-better",
-    "category_id": "06-UI-UX-Animation-Frontend",
-    "category_title": "UI/UX, Animation & Frontend Systems",
-    "one_line_description": "Actionable design engineering principles and agent rules to elevate tactile feel, transitions, and micro-interactions.",
-    "html_url": "https://github.com/jakubkrehel/make-interfaces-feel-better",
-    "stars": 3681,
-    "language": "Markdown",
+    "full_name": "EverMind-AI/MSA",
+    "category_id": "02-Foundation-Models-Inference",
+    "category_title": "Foundation Models & Inference Engines",
+    "one_line_description": "Memory Sparse Attention framework providing scalable, trainable latent memory for 100M-token contexts.",
+    "html_url": "https://github.com/EverMind-AI/MSA",
+    "stars": 3518,
+    "language": "Python",
     "topics": [],
     "tags": [
-      "interface-feel",
-      "design-engineering",
-      "micro-interactions"
+      "sparse-attention",
+      "long-context",
+      "latent-memory",
+      "pytorch"
     ],
-    "node_id": "R_kgDORlqpNQ"
+    "node_id": "R_kgDOQLV9ag"
   },
   {
-    "full_name": "martin-olivier/airgorah",
-    "category_id": "10-Security-Hardware-Experiments",
-    "category_title": "Security, Hardware & Spatial Experiments",
-    "one_line_description": "Modern Rust-based terminal tool for Wi-Fi security auditing, rogue AP detection, and packet inspection.",
-    "html_url": "https://github.com/martin-olivier/airgorah",
-    "stars": 4233,
+    "full_name": "storytold/deckcraft",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "An open-source, clean-room reimplementation of Microsoft PowerPoint written entirely in pure Rust.",
+    "html_url": "https://github.com/storytold/deckcraft",
+    "stars": 3463,
     "language": "Rust",
-    "topics": [
-      "aircrack-ng",
-      "gui",
-      "kali",
-      "linux-app",
-      "security",
-      "security-audit",
-      "wifi",
-      "wifi-security",
-      "wireless"
-    ],
+    "topics": [],
     "tags": [
-      "wifi-security",
-      "auditing",
-      "rust-security",
-      "deauth"
+      "presentation",
+      "rust",
+      "clean-room"
     ],
-    "node_id": "R_kgDOIGVm7g"
+    "node_id": "R_kgDOU_DdmA"
   },
   {
     "full_name": "Sophomoresty/gemini-web2api",
@@ -1812,6 +2390,22 @@
       "web-to-api"
     ],
     "node_id": "R_kgDOSqRsrA"
+  },
+  {
+    "full_name": "diffusionstudio/editor",
+    "category_id": "05-Vision-3D-Creative-Media",
+    "category_title": "Vision, 3D & Creative Media AI",
+    "one_line_description": "Open-source programmatic video editor built specifically for AI agents where edits compile into video.",
+    "html_url": "https://github.com/diffusionstudio/editor",
+    "stars": 3324,
+    "language": "TypeScript",
+    "topics": [],
+    "tags": [
+      "agent-video-editor",
+      "programmatic-video",
+      "code-to-video"
+    ],
+    "node_id": "R_kgDOTQFCmg"
   },
   {
     "full_name": "punitarani/fli",
@@ -1851,29 +2445,6 @@
       "neurips"
     ],
     "node_id": "R_kgDOOyDDLw"
-  },
-  {
-    "full_name": "open-free-llm-api/awesome-freellm-apis",
-    "category_id": "12-Curated-Lists-APIs",
-    "category_title": "Curated Resources, Free APIs & Directory Lists",
-    "one_line_description": "Curated directory of 134+ free LLM APIs and API keys spanning 40+ AI model providers.",
-    "html_url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-    "stars": 4261,
-    "language": "Other",
-    "topics": [
-      "free-llm-api",
-      "free-llm-models",
-      "free-llm-resources",
-      "free-models",
-      "freellm",
-      "freellmapi"
-    ],
-    "tags": [
-      "free-llm-apis",
-      "api-keys",
-      "ai-endpoints"
-    ],
-    "node_id": "R_kgDOSZhniQ"
   },
   {
     "full_name": "codse/animata",
@@ -1923,22 +2494,6 @@
     "node_id": "R_kgDOSQOgGQ"
   },
   {
-    "full_name": "diffusionstudio/editor",
-    "category_id": "05-Vision-3D-Creative-Media",
-    "category_title": "Vision, 3D & Creative Media AI",
-    "one_line_description": "Open-source programmatic video editor built specifically for AI agents where edits compile into video.",
-    "html_url": "https://github.com/diffusionstudio/editor",
-    "stars": 3324,
-    "language": "TypeScript",
-    "topics": [],
-    "tags": [
-      "agent-video-editor",
-      "programmatic-video",
-      "code-to-video"
-    ],
-    "node_id": "R_kgDOTQFCmg"
-  },
-  {
     "full_name": "Liquid4All/cookbook",
     "category_id": "02-Foundation-Models-Inference",
     "category_title": "Foundation Models & Inference Engines",
@@ -1963,20 +2518,35 @@
     "node_id": "R_kgDOP7e24Q"
   },
   {
-    "full_name": "nilbuild/slim",
-    "category_id": "09-Networking-Infrastructure-SelfHosted",
-    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
-    "one_line_description": "Secure local networking CLI that creates instant public URLs and tunnels for localhost development servers.",
-    "html_url": "https://github.com/nilbuild/slim",
-    "stars": 2125,
-    "language": "Go",
-    "topics": [],
-    "tags": [
-      "localhost-tunnel",
-      "public-url",
-      "ngrok-alt"
+    "full_name": "mesamirh/MovieBox-Tui",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Terminal user interface for searching, downloading, and streaming movies, television series, and live television.",
+    "html_url": "https://github.com/mesamirh/MovieBox-Tui",
+    "stars": 2522,
+    "language": "Rust",
+    "topics": [
+      "anime",
+      "cli",
+      "downloader",
+      "iptv",
+      "moviebox",
+      "movies",
+      "mpv",
+      "ratatui",
+      "rust",
+      "series",
+      "streaming",
+      "terminal",
+      "tui",
+      "tv-shows"
     ],
-    "node_id": "R_kgDORZfZmw"
+    "tags": [
+      "tui-media",
+      "streaming",
+      "rust-cli"
+    ],
+    "node_id": "R_kgDOTaHOzA"
   },
   {
     "full_name": "vibheksoni/stealth-browser-mcp",
@@ -2016,6 +2586,22 @@
     "node_id": "R_kgDOPa3YDg"
   },
   {
+    "full_name": "nilbuild/slim",
+    "category_id": "09-Networking-Infrastructure-SelfHosted",
+    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
+    "one_line_description": "Secure local networking CLI that creates instant public URLs and tunnels for localhost development servers.",
+    "html_url": "https://github.com/nilbuild/slim",
+    "stars": 2125,
+    "language": "Go",
+    "topics": [],
+    "tags": [
+      "localhost-tunnel",
+      "public-url",
+      "ngrok-alt"
+    ],
+    "node_id": "R_kgDORZfZmw"
+  },
+  {
     "full_name": "AWeirdDev/flights",
     "category_id": "07-Web-Scraping-Automation",
     "category_title": "Web Scraping, Headless Browsers & Automation",
@@ -2041,37 +2627,6 @@
       "travel-data"
     ],
     "node_id": "R_kgDOL6iBjQ"
-  },
-  {
-    "full_name": "mesamirh/MovieBox-Tui",
-    "category_id": "08-Developer-Tools-CLI",
-    "category_title": "Developer Power Tools, CLI & Media Workflows",
-    "one_line_description": "Terminal user interface for searching, downloading, and streaming movies, television series, and live television.",
-    "html_url": "https://github.com/mesamirh/MovieBox-Tui",
-    "stars": 2522,
-    "language": "Rust",
-    "topics": [
-      "anime",
-      "cli",
-      "downloader",
-      "iptv",
-      "moviebox",
-      "movies",
-      "mpv",
-      "ratatui",
-      "rust",
-      "series",
-      "streaming",
-      "terminal",
-      "tui",
-      "tv-shows"
-    ],
-    "tags": [
-      "tui-media",
-      "streaming",
-      "rust-cli"
-    ],
-    "node_id": "R_kgDOTaHOzA"
   },
   {
     "full_name": "nasa-gibs/worldview",
@@ -2146,6 +2701,22 @@
     "node_id": "R_kgDORYkBQg"
   },
   {
+    "full_name": "Jakeschincariol/instagram-agent-skill",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Suite of thirteen Claude skills running Instagram account operations, hook generation, and research.",
+    "html_url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+    "stars": 1539,
+    "language": "Python",
+    "topics": [],
+    "tags": [
+      "claude-skills",
+      "instagram-automation",
+      "social-ai"
+    ],
+    "node_id": "R_kgDOUZDaWQ"
+  },
+  {
     "full_name": "PatterAI/Patter",
     "category_id": "04-Speech-Voice-Audio-AI",
     "category_title": "Speech, Voice & Audio AI",
@@ -2205,26 +2776,49 @@
     "node_id": "R_kgDOSfrz1Q"
   },
   {
-    "full_name": "kanwas-ai/kanwas",
-    "category_id": "01-AI-Agents-Frameworks",
-    "category_title": "AI Agents & Autonomous Frameworks",
-    "one_line_description": "Shared interactive whiteboard and context board designed for collaborative human-agent task planning.",
-    "html_url": "https://github.com/kanwas-ai/kanwas",
-    "stars": 752,
-    "language": "TypeScript",
+    "full_name": "makalin/KeyForge3D",
+    "category_id": "05-Vision-3D-Creative-Media",
+    "category_title": "Vision, 3D & Creative Media AI",
+    "one_line_description": "Computer vision utility that converts photos of physical keys into accurate 3D-printable STL files.",
+    "html_url": "https://github.com/makalin/KeyForge3D",
+    "stars": 861,
+    "language": "Python",
     "topics": [
-      "agents",
-      "canvas",
-      "collaboration",
-      "context-management"
+      "3d-printing",
+      "computer-vision",
+      "hardware-hacking",
+      "image-processing",
+      "key-replication",
+      "opencv",
+      "physical-replication",
+      "python",
+      "security-research",
+      "stl",
+      "trimesh"
     ],
     "tags": [
-      "shared-context",
-      "collaboration",
-      "canvas",
-      "agents"
+      "key-replication",
+      "image-to-3d",
+      "stl",
+      "3d-printing"
     ],
-    "node_id": "R_kgDOSJfm3A"
+    "node_id": "R_kgDOORabVQ"
+  },
+  {
+    "full_name": "blendi-remade/agentcraft",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Modular agent framework and sandbox orchestrator for building multi-step agent environments.",
+    "html_url": "https://github.com/blendi-remade/agentcraft",
+    "stars": 799,
+    "language": "Java",
+    "topics": [],
+    "tags": [
+      "agent-framework",
+      "java",
+      "orchestration"
+    ],
+    "node_id": "R_kgDOU5iEIw"
   },
   {
     "full_name": "suislanchez/polymarket-kalshi-weather-bot",
@@ -2256,33 +2850,26 @@
     "node_id": "R_kgDORNXxkA"
   },
   {
-    "full_name": "makalin/KeyForge3D",
-    "category_id": "05-Vision-3D-Creative-Media",
-    "category_title": "Vision, 3D & Creative Media AI",
-    "one_line_description": "Computer vision utility that converts photos of physical keys into accurate 3D-printable STL files.",
-    "html_url": "https://github.com/makalin/KeyForge3D",
-    "stars": 861,
-    "language": "Python",
+    "full_name": "kanwas-ai/kanwas",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Shared interactive whiteboard and context board designed for collaborative human-agent task planning.",
+    "html_url": "https://github.com/kanwas-ai/kanwas",
+    "stars": 752,
+    "language": "TypeScript",
     "topics": [
-      "3d-printing",
-      "computer-vision",
-      "hardware-hacking",
-      "image-processing",
-      "key-replication",
-      "opencv",
-      "physical-replication",
-      "python",
-      "security-research",
-      "stl",
-      "trimesh"
+      "agents",
+      "canvas",
+      "collaboration",
+      "context-management"
     ],
     "tags": [
-      "key-replication",
-      "image-to-3d",
-      "stl",
-      "3d-printing"
+      "shared-context",
+      "collaboration",
+      "canvas",
+      "agents"
     ],
-    "node_id": "R_kgDOORabVQ"
+    "node_id": "R_kgDOSJfm3A"
   },
   {
     "full_name": "shobhit99/SuperIsland",
@@ -2306,6 +2893,28 @@
     "node_id": "R_kgDOR-Wd7A"
   },
   {
+    "full_name": "zeusinsight/FinderSearch",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Native macOS file browser featuring lightning-fast fuzzy search powered by an fsearch engine.",
+    "html_url": "https://github.com/zeusinsight/FinderSearch",
+    "stars": 669,
+    "language": "Swift",
+    "topics": [
+      "appkit",
+      "file-manager",
+      "macos",
+      "search",
+      "swift"
+    ],
+    "tags": [
+      "macos",
+      "fuzzy-search",
+      "file-manager"
+    ],
+    "node_id": "R_kgDOVCGkwQ"
+  },
+  {
     "full_name": "quiet-node/thuki",
     "category_id": "01-AI-Agents-Frameworks",
     "category_title": "AI Agents & Autonomous Frameworks",
@@ -2320,6 +2929,102 @@
       "rust"
     ],
     "node_id": "R_kgDORsWm5A"
+  },
+  {
+    "full_name": "rit3zh/expo-backdrop",
+    "category_id": "06-UI-UX-Animation-Frontend",
+    "category_title": "UI/UX, Animation & Frontend Systems",
+    "one_line_description": "Hardware-accelerated native blur and backdrop view primitives tailored for React Native and Expo.",
+    "html_url": "https://github.com/rit3zh/expo-backdrop",
+    "stars": 413,
+    "language": "Kotlin",
+    "topics": [],
+    "tags": [
+      "expo",
+      "react-native",
+      "blur-effects"
+    ],
+    "node_id": "R_kgDOTlrcDQ"
+  },
+  {
+    "full_name": "rbrown101010/bluey-by-riley",
+    "category_id": "06-UI-UX-Animation-Frontend",
+    "category_title": "UI/UX, Animation & Frontend Systems",
+    "one_line_description": "Interactive animated blueberry character bridging iOS and macOS with expressive tracking eyes.",
+    "html_url": "https://github.com/rbrown101010/bluey-by-riley",
+    "stars": 392,
+    "language": "Swift",
+    "topics": [],
+    "tags": [
+      "swift",
+      "animation",
+      "macos-companion"
+    ],
+    "node_id": "R_kgDOU5GU9A"
+  },
+  {
+    "full_name": "opencoredev/bg0",
+    "category_id": "05-Vision-3D-Creative-Media",
+    "category_title": "Vision, 3D & Creative Media AI",
+    "one_line_description": "Zero-install, browser-local AI background removal running privately client-side via WebAssembly.",
+    "html_url": "https://github.com/opencoredev/bg0",
+    "stars": 363,
+    "language": "TypeScript",
+    "topics": [],
+    "tags": [
+      "background-removal",
+      "client-side-ai",
+      "wasm"
+    ],
+    "node_id": "R_kgDOUaw53g"
+  },
+  {
+    "full_name": "rit3zh/expo-dynamic-notifications",
+    "category_id": "06-UI-UX-Animation-Frontend",
+    "category_title": "UI/UX, Animation & Frontend Systems",
+    "one_line_description": "Dynamic Island\u2013styled interactive in-app notification toasts and banners for React Native.",
+    "html_url": "https://github.com/rit3zh/expo-dynamic-notifications",
+    "stars": 263,
+    "language": "TypeScript",
+    "topics": [],
+    "tags": [
+      "dynamic-island",
+      "react-native",
+      "in-app-alerts"
+    ],
+    "node_id": "R_kgDOUgDMUg"
+  },
+  {
+    "full_name": "Lelonio/Square",
+    "category_id": "04-Speech-Voice-Audio-AI",
+    "category_title": "Speech, Voice & Audio AI",
+    "one_line_description": "Unofficial Spotify and YouTube Music Android client crafted in Liquid Glass with native DSP audio effects.",
+    "html_url": "https://github.com/Lelonio/Square",
+    "stars": 189,
+    "language": "Kotlin",
+    "topics": [
+      "alternative",
+      "android",
+      "android-application",
+      "client",
+      "glassmorphism",
+      "innertube",
+      "librespot",
+      "liquid-glass",
+      "spotify",
+      "spotify-connect",
+      "spotifyapi",
+      "youtube-music",
+      "youtube-player",
+      "ytdlnis"
+    ],
+    "tags": [
+      "android-client",
+      "music-player",
+      "liquid-glass",
+      "dsp"
+    ],
+    "node_id": "R_kgDOTvzd0A"
   },
   {
     "full_name": "saleh2001k/react-native-nitro-theme-transition",
@@ -2391,217 +3096,6 @@
     "node_id": "R_kgDOTpjTtA"
   },
   {
-    "full_name": "Lelonio/Square",
-    "category_id": "04-Speech-Voice-Audio-AI",
-    "category_title": "Speech, Voice & Audio AI",
-    "one_line_description": "Unofficial Spotify and YouTube Music Android client crafted in Liquid Glass with native DSP audio effects.",
-    "html_url": "https://github.com/Lelonio/Square",
-    "stars": 189,
-    "language": "Kotlin",
-    "topics": [
-      "alternative",
-      "android",
-      "android-application",
-      "client",
-      "glassmorphism",
-      "innertube",
-      "librespot",
-      "liquid-glass",
-      "spotify",
-      "spotify-connect",
-      "spotifyapi",
-      "youtube-music",
-      "youtube-player",
-      "ytdlnis"
-    ],
-    "tags": [
-      "android-client",
-      "music-player",
-      "liquid-glass",
-      "dsp"
-    ],
-    "node_id": "R_kgDOTvzd0A"
-  },
-  {
-    "full_name": "ratnam1510/turborag",
-    "category_id": "03-RAG-Search-Document-AI",
-    "category_title": "RAG, Search & Document Intelligence",
-    "one_line_description": "Production-grade compressed vector retrieval engine combining extreme quantization with graph search.",
-    "html_url": "https://github.com/ratnam1510/turborag",
-    "stars": 8,
-    "language": "Python",
-    "topics": [],
-    "tags": [
-      "vector-search",
-      "quantization",
-      "graph-rag",
-      "turboquant"
-    ],
-    "node_id": "R_kgDORzZdYw"
-  },
-  {
-    "full_name": "HunxByts/GhostTrack",
-    "category_id": "10-Security-Hardware-Experiments",
-    "category_title": "Security, Hardware & Spatial Experiments",
-    "one_line_description": "Lightweight OSINT and mobile geolocation tracker leveraging phone numbers and IP coordinates.",
-    "html_url": "https://github.com/HunxByts/GhostTrack",
-    "stars": 18983,
-    "language": "Python",
-    "topics": [
-      "cybersecurity",
-      "fyp",
-      "hacking",
-      "hacking-tool",
-      "indonesia",
-      "information",
-      "information-gathering",
-      "ip-geolocation",
-      "linux",
-      "osint",
-      "osint-python",
-      "osint-tool",
-      "pentesting",
-      "phone-number",
-      "python",
-      "python-hacking",
-      "termux",
-      "termux-hacks",
-      "termux-tool"
-    ],
-    "tags": [
-      "osint",
-      "security",
-      "geolocation"
-    ],
-    "node_id": "R_kgDOJXFz5Q"
-  },
-  {
-    "full_name": "storytold/deckcraft",
-    "category_id": "08-Developer-Tools-CLI",
-    "category_title": "Developer Power Tools, CLI & Media Workflows",
-    "one_line_description": "An open-source, clean-room reimplementation of Microsoft PowerPoint written entirely in pure Rust.",
-    "html_url": "https://github.com/storytold/deckcraft",
-    "stars": 3463,
-    "language": "Rust",
-    "topics": [],
-    "tags": [
-      "presentation",
-      "rust",
-      "clean-room"
-    ],
-    "node_id": "R_kgDOU_DdmA"
-  },
-  {
-    "full_name": "storytold/wordcraft",
-    "category_id": "08-Developer-Tools-CLI",
-    "category_title": "Developer Power Tools, CLI & Media Workflows",
-    "one_line_description": "Fast, lightweight clean-room reimplementation of Microsoft Word built from scratch in pure Rust.",
-    "html_url": "https://github.com/storytold/wordcraft",
-    "stars": 13267,
-    "language": "Rust",
-    "topics": [],
-    "tags": [
-      "word-processor",
-      "rust",
-      "desktop-app"
-    ],
-    "node_id": "R_kgDOU_PZLA"
-  },
-  {
-    "full_name": "rbrown101010/bluey-by-riley",
-    "category_id": "06-UI-UX-Animation-Frontend",
-    "category_title": "UI/UX, Animation & Frontend Systems",
-    "one_line_description": "Interactive animated blueberry character bridging iOS and macOS with expressive tracking eyes.",
-    "html_url": "https://github.com/rbrown101010/bluey-by-riley",
-    "stars": 392,
-    "language": "Swift",
-    "topics": [],
-    "tags": [
-      "swift",
-      "animation",
-      "macos-companion"
-    ],
-    "node_id": "R_kgDOU5GU9A"
-  },
-  {
-    "full_name": "ItzMeKoala/Open-Macro",
-    "category_id": "08-Developer-Tools-CLI",
-    "category_title": "Developer Power Tools, CLI & Media Workflows",
-    "one_line_description": "Open-source macro pad software and hardware automation utility for custom desktop workflows.",
-    "html_url": "https://github.com/ItzMeKoala/Open-Macro",
-    "stars": 2,
-    "language": "C#",
-    "topics": [],
-    "tags": [
-      "macros",
-      "c-sharp",
-      "desktop-automation"
-    ],
-    "node_id": "R_kgDOVE_S5A"
-  },
-  {
-    "full_name": "vxcontrol/pentagi",
-    "category_id": "01-AI-Agents-Frameworks",
-    "category_title": "AI Agents & Autonomous Frameworks",
-    "one_line_description": "Fully autonomous multi-agent offensive security system for end-to-end penetration testing.",
-    "html_url": "https://github.com/vxcontrol/pentagi",
-    "stars": 30529,
-    "language": "Go",
-    "topics": [
-      "ai-agents",
-      "ai-security-tool",
-      "anthropic",
-      "autonomous-agents",
-      "golang",
-      "gpt",
-      "graphql",
-      "multi-agent-system",
-      "offensive-security",
-      "open-source",
-      "openai",
-      "penetration-testing",
-      "penetration-testing-tools",
-      "react",
-      "security-automation",
-      "security-testing",
-      "security-tools",
-      "self-hosted"
-    ],
-    "tags": [
-      "ai-agents",
-      "pentesting",
-      "autonomous-security"
-    ],
-    "node_id": "R_kgDONmu-ag"
-  },
-  {
-    "full_name": "anmolkapil/plexo",
-    "category_id": "09-Networking-Infrastructure-SelfHosted",
-    "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
-    "one_line_description": "Cross-platform download accelerator that pools multiple network adapters and connections concurrently.",
-    "html_url": "https://github.com/anmolkapil/plexo",
-    "stars": 4451,
-    "language": "TypeScript",
-    "topics": [
-      "bandwidth-aggregation",
-      "cross-platform",
-      "desktop-app",
-      "downloader",
-      "downloadmanager",
-      "linux",
-      "macos",
-      "multiconnection",
-      "parallel-downloads",
-      "windows"
-    ],
-    "tags": [
-      "networking",
-      "download-accelerator",
-      "bandwidth-bonding"
-    ],
-    "node_id": "R_kgDOUbsqXw"
-  },
-  {
     "full_name": "jhmeel/bigfoot",
     "category_id": "01-AI-Agents-Frameworks",
     "category_title": "AI Agents & Autonomous Frameworks",
@@ -2627,530 +3121,36 @@
     "node_id": "R_kgDOU02sxg"
   },
   {
-    "full_name": "Graphify-Labs/graphify",
-    "category_id": "08-Developer-Tools-CLI",
-    "category_title": "Developer Power Tools, CLI & Media Workflows",
-    "one_line_description": "Deterministic code graph engine converting repositories and docs into queryable AST Leiden knowledge graphs.",
-    "html_url": "https://github.com/Graphify-Labs/graphify",
-    "stars": 126968,
-    "language": "Python",
-    "topics": [
-      "ai-agents",
-      "antigravity",
-      "ast",
-      "claude-code",
-      "code-analysis",
-      "code-search",
-      "codex",
-      "cursor",
-      "developer-tools",
-      "gemini",
-      "graphify",
-      "graphrag",
-      "knowledge-graph",
-      "leiden",
-      "llm",
-      "mcp",
-      "openclaw",
-      "rag",
-      "skills",
-      "tree-sitter"
-    ],
-    "tags": [
-      "code-graph",
-      "knowledge-graph",
-      "ast-analysis"
-    ],
-    "node_id": "R_kgDOR4-pDw"
-  },
-  {
-    "full_name": "zeusinsight/FinderSearch",
-    "category_id": "08-Developer-Tools-CLI",
-    "category_title": "Developer Power Tools, CLI & Media Workflows",
-    "one_line_description": "Native macOS file browser featuring lightning-fast fuzzy search powered by an fsearch engine.",
-    "html_url": "https://github.com/zeusinsight/FinderSearch",
-    "stars": 669,
-    "language": "Swift",
-    "topics": [
-      "appkit",
-      "file-manager",
-      "macos",
-      "search",
-      "swift"
-    ],
-    "tags": [
-      "macos",
-      "fuzzy-search",
-      "file-manager"
-    ],
-    "node_id": "R_kgDOVCGkwQ"
-  },
-  {
-    "full_name": "storytold/cadcraft",
-    "category_id": "08-Developer-Tools-CLI",
-    "category_title": "Developer Power Tools, CLI & Media Workflows",
-    "one_line_description": "Open-source AutoCAD-style 2D/3D computer-aided drafting and modeling application written in Rust.",
-    "html_url": "https://github.com/storytold/cadcraft",
-    "stars": 5184,
-    "language": "Rust",
-    "topics": [],
-    "tags": [
-      "cad",
-      "rust",
-      "drafting"
-    ],
-    "node_id": "R_kgDOU_DMSg"
-  },
-  {
-    "full_name": "storytold/pdfcraft",
-    "category_id": "08-Developer-Tools-CLI",
-    "category_title": "Developer Power Tools, CLI & Media Workflows",
-    "one_line_description": "Scratch-built high-performance PDF reader, editor, and manipulator developed in pure Rust.",
-    "html_url": "https://github.com/storytold/pdfcraft",
-    "stars": 14517,
-    "language": "Rust",
-    "topics": [
-      "document-processing",
-      "documents",
-      "pdf",
-      "pdf-generation",
-      "pdf-processing",
-      "pdf-tools",
-      "pdf-viewer",
-      "rust"
-    ],
-    "tags": [
-      "pdf-editor",
-      "rust",
-      "document-tools"
-    ],
-    "node_id": "R_kgDOU1UaEg"
-  },
-  {
-    "full_name": "storytold/filmcraft",
-    "category_id": "05-Vision-3D-Creative-Media",
-    "category_title": "Vision, 3D & Creative Media AI",
-    "one_line_description": "Clean-room, non-linear video editing studio written entirely from scratch in pure Rust.",
-    "html_url": "https://github.com/storytold/filmcraft",
-    "stars": 13913,
-    "language": "Rust",
-    "topics": [
-      "art",
-      "rust",
-      "video",
-      "video-editing",
-      "video-editor",
-      "video-processing"
-    ],
-    "tags": [
-      "video-editor",
-      "rust",
-      "creative-media"
-    ],
-    "node_id": "R_kgDOU1UwWQ"
-  },
-  {
-    "full_name": "storytold/photocraft",
-    "category_id": "05-Vision-3D-Creative-Media",
-    "category_title": "Vision, 3D & Creative Media AI",
-    "one_line_description": "Open-source raster and vector photo editing suite written from scratch in pure Rust.",
-    "html_url": "https://github.com/storytold/photocraft",
-    "stars": 63627,
-    "language": "Rust",
-    "topics": [
-      "art",
-      "image-editing",
-      "image-editing-software",
-      "image-editor",
-      "images",
-      "photo-editing",
-      "rust"
-    ],
-    "tags": [
-      "photo-editor",
-      "rust",
-      "graphics"
-    ],
-    "node_id": "R_kgDOU1UDDw"
-  },
-  {
-    "full_name": "blendi-remade/agentcraft",
-    "category_id": "01-AI-Agents-Frameworks",
-    "category_title": "AI Agents & Autonomous Frameworks",
-    "one_line_description": "Modular agent framework and sandbox orchestrator for building multi-step agent environments.",
-    "html_url": "https://github.com/blendi-remade/agentcraft",
-    "stars": 799,
-    "language": "Java",
-    "topics": [],
-    "tags": [
-      "agent-framework",
-      "java",
-      "orchestration"
-    ],
-    "node_id": "R_kgDOU5iEIw"
-  },
-  {
-    "full_name": "Jakeschincariol/instagram-agent-skill",
-    "category_id": "01-AI-Agents-Frameworks",
-    "category_title": "AI Agents & Autonomous Frameworks",
-    "one_line_description": "Suite of thirteen Claude skills running Instagram account operations, hook generation, and research.",
-    "html_url": "https://github.com/Jakeschincariol/instagram-agent-skill",
-    "stars": 1539,
+    "full_name": "ratnam1510/turborag",
+    "category_id": "03-RAG-Search-Document-AI",
+    "category_title": "RAG, Search & Document Intelligence",
+    "one_line_description": "Production-grade compressed vector retrieval engine combining extreme quantization with graph search.",
+    "html_url": "https://github.com/ratnam1510/turborag",
+    "stars": 8,
     "language": "Python",
     "topics": [],
     "tags": [
-      "claude-skills",
-      "instagram-automation",
-      "social-ai"
-    ],
-    "node_id": "R_kgDOUZDaWQ"
-  },
-  {
-    "full_name": "tinyhumansai/openhuman",
-    "category_id": "01-AI-Agents-Frameworks",
-    "category_title": "AI Agents & Autonomous Frameworks",
-    "one_line_description": "Ultralight, cost-efficient Rust agent harness capable of hosting 500+ autonomous agents on minimal VPS hardware.",
-    "html_url": "https://github.com/tinyhumansai/openhuman",
-    "stars": 42086,
-    "language": "Rust",
-    "topics": [
-      "agent-orchestration",
-      "ai-agents",
-      "ai-assistant",
-      "desktop",
-      "llm",
-      "local-first",
-      "mcp",
-      "personal-ai",
-      "privacy",
-      "rust",
-      "second-brain",
-      "tauri"
-    ],
-    "tags": [
-      "agent-harness",
-      "rust",
-      "local-first"
-    ],
-    "node_id": "R_kgDORTXxrg"
-  },
-  {
-    "full_name": "odysseus-dev/odysseus",
-    "category_id": "01-AI-Agents-Frameworks",
-    "category_title": "AI Agents & Autonomous Frameworks",
-    "one_line_description": "Privacy-centric self-hosted AI workspace providing private document indexing and collaborative models.",
-    "html_url": "https://github.com/odysseus-dev/odysseus",
-    "stars": 93631,
-    "language": "Python",
-    "topics": [],
-    "tags": [
-      "self-hosted",
-      "ai-workspace",
-      "privacy"
-    ],
-    "node_id": "R_kgDOStCJPg"
-  },
-  {
-    "full_name": "LaurieWired/GhidraMCP",
-    "category_id": "08-Developer-Tools-CLI",
-    "category_title": "Developer Power Tools, CLI & Media Workflows",
-    "one_line_description": "Model Context Protocol server connecting LLMs directly to Ghidra for interactive reverse engineering.",
-    "html_url": "https://github.com/LaurieWired/GhidraMCP",
-    "stars": 11293,
-    "language": "Java",
-    "topics": [],
-    "tags": [
-      "mcp-server",
-      "ghidra",
-      "reverse-engineering"
-    ],
-    "node_id": "R_kgDOONK_fA"
-  },
-  {
-    "full_name": "SYSTRAN/faster-whisper",
-    "category_id": "04-Speech-Voice-Audio-AI",
-    "category_title": "Speech, Voice & Audio AI",
-    "one_line_description": "Reimplementation of OpenAI's Whisper speech-to-text using CTranslate2, delivering 4x speedups.",
-    "html_url": "https://github.com/SYSTRAN/faster-whisper",
-    "stars": 25883,
-    "language": "Python",
-    "topics": [
-      "deep-learning",
-      "inference",
-      "openai",
+      "vector-search",
       "quantization",
-      "speech-recognition",
-      "speech-to-text",
-      "transformer",
-      "whisper"
+      "graph-rag",
+      "turboquant"
     ],
-    "tags": [
-      "speech-to-text",
-      "ctranslate2",
-      "whisper"
-    ],
-    "node_id": "R_kgDOI8jj-Q"
+    "node_id": "R_kgDORzZdYw"
   },
   {
-    "full_name": "latent-spaces/brag",
+    "full_name": "ItzMeKoala/Open-Macro",
     "category_id": "08-Developer-Tools-CLI",
     "category_title": "Developer Power Tools, CLI & Media Workflows",
-    "one_line_description": "CLI tool that turns newly built codebases into shareable motion demo videos with a single prompt.",
-    "html_url": "https://github.com/latent-spaces/brag",
-    "stars": 16171,
-    "language": "Python",
-    "topics": [
-      "agent-skills",
-      "claude-code",
-      "claude-skills",
-      "hyperframes",
-      "launch-video",
-      "video-generation"
-    ],
-    "tags": [
-      "demo-generator",
-      "claude-code",
-      "video-cli"
-    ],
-    "node_id": "R_kgDOS8p5sw"
-  },
-  {
-    "full_name": "morluto/rea",
-    "category_id": "08-Developer-Tools-CLI",
-    "category_title": "Developer Power Tools, CLI & Media Workflows",
-    "one_line_description": "Autonomous agentic reverse-engineering tool automating decompilation and static binary analysis.",
-    "html_url": "https://github.com/morluto/rea",
-    "stars": 274580,
-    "language": "TypeScript",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "binary-analysis",
-      "claude-code",
-      "cli",
-      "codex",
-      "cordis",
-      "decompiler",
-      "developer-tools",
-      "dsh",
-      "dsh-plugin",
-      "ghidra",
-      "hopper",
-      "llm",
-      "mcp",
-      "model-context-protocol",
-      "rea",
-      "reverse-engineering",
-      "static-analysis",
-      "touhou"
-    ],
-    "tags": [
-      "reverse-engineering",
-      "agent-skills",
-      "binary-analysis"
-    ],
-    "node_id": "R_kgDOSB6hVQ"
-  },
-  {
-    "full_name": "trufflesecurity/trufflehog",
-    "category_id": "10-Security-Hardware-Experiments",
-    "category_title": "Security, Hardware & Spatial Experiments",
-    "one_line_description": "High-performance leaked credential and secrets scanner with real-time verification against remote APIs.",
-    "html_url": "https://github.com/trufflesecurity/trufflehog",
-    "stars": 28530,
-    "language": "Go",
-    "topics": [
-      "credentials",
-      "devsecops",
-      "dynamic-analysis",
-      "precommit",
-      "scanning",
-      "secret",
-      "secret-management",
-      "secrets",
-      "security",
-      "security-tools",
-      "trufflehog",
-      "verification"
-    ],
-    "tags": [
-      "secret-scanner",
-      "devsecops",
-      "credential-security"
-    ],
-    "node_id": "MDEwOlJlcG9zaXRvcnk3NzcyNjE3Nw=="
-  },
-  {
-    "full_name": "rit3zh/expo-backdrop",
-    "category_id": "06-UI-UX-Animation-Frontend",
-    "category_title": "UI/UX, Animation & Frontend Systems",
-    "one_line_description": "Hardware-accelerated native blur and backdrop view primitives tailored for React Native and Expo.",
-    "html_url": "https://github.com/rit3zh/expo-backdrop",
-    "stars": 413,
-    "language": "Kotlin",
+    "one_line_description": "Open-source macro pad software and hardware automation utility for custom desktop workflows.",
+    "html_url": "https://github.com/ItzMeKoala/Open-Macro",
+    "stars": 2,
+    "language": "C#",
     "topics": [],
     "tags": [
-      "expo",
-      "react-native",
-      "blur-effects"
+      "macros",
+      "c-sharp",
+      "desktop-automation"
     ],
-    "node_id": "R_kgDOTlrcDQ"
-  },
-  {
-    "full_name": "NandhaKishorM/laya",
-    "category_id": "02-Foundation-Models-Inference",
-    "category_title": "Foundation Models & Inference Engines",
-    "one_line_description": "Non-autoregressive System 1 decision engine executing typed choices and scores in a single forward pass.",
-    "html_url": "https://github.com/NandhaKishorM/laya",
-    "stars": 33068,
-    "language": "Python",
-    "topics": [
-      "calibration",
-      "classification",
-      "decision-model",
-      "huggingface",
-      "jev",
-      "modernbert",
-      "multilingual",
-      "nlp",
-      "python",
-      "pytorch",
-      "routing",
-      "typed-decisions",
-      "zero-shot"
-    ],
-    "tags": [
-      "system-1",
-      "decision-engine",
-      "fast-inference"
-    ],
-    "node_id": "R_kgDOUfqq7Q"
-  },
-  {
-    "full_name": "mmccaff/PlacesToPostYourStartup",
-    "category_id": "12-Curated-Lists-APIs",
-    "category_title": "Curated Resources, Free APIs & Directory Lists",
-    "one_line_description": "Hand-curated directory of launch pads, communities, and portals to acquire early beta adopters.",
-    "html_url": "https://github.com/mmccaff/PlacesToPostYourStartup",
-    "stars": 8091,
-    "language": "Other",
-    "topics": [
-      "awesome",
-      "awesome-list",
-      "hacktoberfest",
-      "list",
-      "marketing",
-      "startups"
-    ],
-    "tags": [
-      "startup-launch",
-      "directories",
-      "growth"
-    ],
-    "node_id": "MDEwOlJlcG9zaXRvcnkxNjg5NDc3Mg=="
-  },
-  {
-    "full_name": "rit3zh/expo-dynamic-notifications",
-    "category_id": "06-UI-UX-Animation-Frontend",
-    "category_title": "UI/UX, Animation & Frontend Systems",
-    "one_line_description": "Dynamic Island\u2013styled interactive in-app notification toasts and banners for React Native.",
-    "html_url": "https://github.com/rit3zh/expo-dynamic-notifications",
-    "stars": 263,
-    "language": "TypeScript",
-    "topics": [],
-    "tags": [
-      "dynamic-island",
-      "react-native",
-      "in-app-alerts"
-    ],
-    "node_id": "R_kgDOUgDMUg"
-  },
-  {
-    "full_name": "browser-use/jev-ultrafast",
-    "category_id": "07-Web-Scraping-Automation",
-    "category_title": "Web Scraping, Headless Browsers & Automation",
-    "one_line_description": "Ultralight, low-latency web automation agent optimized for high-throughput headless browser operations.",
-    "html_url": "https://github.com/browser-use/jev-ultrafast",
-    "stars": 23029,
-    "language": "Python",
-    "topics": [],
-    "tags": [
-      "web-agent",
-      "browser-automation",
-      "headless"
-    ],
-    "node_id": "R_kgDOUeBQeg"
-  },
-  {
-    "full_name": "opencoredev/bg0",
-    "category_id": "05-Vision-3D-Creative-Media",
-    "category_title": "Vision, 3D & Creative Media AI",
-    "one_line_description": "Zero-install, browser-local AI background removal running privately client-side via WebAssembly.",
-    "html_url": "https://github.com/opencoredev/bg0",
-    "stars": 363,
-    "language": "TypeScript",
-    "topics": [],
-    "tags": [
-      "background-removal",
-      "client-side-ai",
-      "wasm"
-    ],
-    "node_id": "R_kgDOUaw53g"
-  },
-  {
-    "full_name": "google/artemis",
-    "category_id": "01-AI-Agents-Frameworks",
-    "category_title": "AI Agents & Autonomous Frameworks",
-    "one_line_description": "Google's framework translating natural-language instructions into reliable end-to-end Android automation.",
-    "html_url": "https://github.com/google/artemis",
-    "stars": 11913,
-    "language": "Python",
-    "topics": [
-      "ai-agents",
-      "android",
-      "google",
-      "test-automation",
-      "testing"
-    ],
-    "tags": [
-      "android-automation",
-      "mobile-agents",
-      "benchmarks"
-    ],
-    "node_id": "R_kgDOT3oQWg"
-  },
-  {
-    "full_name": "ComposioHQ/composio",
-    "category_id": "01-AI-Agents-Frameworks",
-    "category_title": "AI Agents & Autonomous Frameworks",
-    "one_line_description": "Unified tool orchestration platform and SDK providing 1,000+ app integrations for AI agents.",
-    "html_url": "https://github.com/ComposioHQ/composio",
-    "stars": 30579,
-    "language": "TypeScript",
-    "topics": [
-      "agentic-ai",
-      "agents",
-      "ai",
-      "ai-agents",
-      "aiagents",
-      "developer-tools",
-      "function-calling",
-      "gpt-4",
-      "javascript",
-      "js",
-      "llm",
-      "llmops",
-      "mcp",
-      "python",
-      "remote-mcp-server",
-      "sse",
-      "typescript"
-    ],
-    "tags": [
-      "tool-orchestration",
-      "mcp",
-      "integrations"
-    ],
-    "node_id": "R_kgDOLW_YDA"
+    "node_id": "R_kgDOVE_S5A"
   }
 ]

@@ -44,6 +44,24 @@
 - **Stars**: ⭐ 674
 - **Tags**: `#dynamic-island` `#macos-notch` `#swiftui`
 
+### [rit3zh/expo-backdrop](https://github.com/rit3zh/expo-backdrop)
+- **What it does**: Hardware-accelerated native blur and backdrop view primitives tailored for React Native and Expo.
+- **Primary Stack**: `Kotlin`
+- **Stars**: ⭐ 413
+- **Tags**: `#expo` `#react-native` `#blur-effects`
+
+### [rbrown101010/bluey-by-riley](https://github.com/rbrown101010/bluey-by-riley)
+- **What it does**: Interactive animated blueberry character bridging iOS and macOS with expressive tracking eyes.
+- **Primary Stack**: `Swift`
+- **Stars**: ⭐ 392
+- **Tags**: `#swift` `#animation` `#macos-companion`
+
+### [rit3zh/expo-dynamic-notifications](https://github.com/rit3zh/expo-dynamic-notifications)
+- **What it does**: Dynamic Island–styled interactive in-app notification toasts and banners for React Native.
+- **Primary Stack**: `TypeScript`
+- **Stars**: ⭐ 263
+- **Tags**: `#dynamic-island` `#react-native` `#in-app-alerts`
+
 ### [saleh2001k/react-native-nitro-theme-transition](https://github.com/saleh2001k/react-native-nitro-theme-transition)
 - **What it does**: High-performance native theme transition library for React Native powered by Nitro Modules.
 - **Primary Stack**: `TypeScript`
@@ -55,22 +73,4 @@
 - **Primary Stack**: `TypeScript`
 - **Stars**: ⭐ 94
 - **Tags**: `#react-native` `#fluid-animation` `#jelly-motion` `#reanimated`
-
-### [rbrown101010/bluey-by-riley](https://github.com/rbrown101010/bluey-by-riley)
-- **What it does**: Interactive animated blueberry character bridging iOS and macOS with expressive tracking eyes.
-- **Primary Stack**: `Swift`
-- **Stars**: ⭐ 392
-- **Tags**: `#swift` `#animation` `#macos-companion`
-
-### [rit3zh/expo-backdrop](https://github.com/rit3zh/expo-backdrop)
-- **What it does**: Hardware-accelerated native blur and backdrop view primitives tailored for React Native and Expo.
-- **Primary Stack**: `Kotlin`
-- **Stars**: ⭐ 413
-- **Tags**: `#expo` `#react-native` `#blur-effects`
-
-### [rit3zh/expo-dynamic-notifications](https://github.com/rit3zh/expo-dynamic-notifications)
-- **What it does**: Dynamic Island–styled interactive in-app notification toasts and banners for React Native.
-- **Primary Stack**: `TypeScript`
-- **Stars**: ⭐ 263
-- **Tags**: `#dynamic-island` `#react-native` `#in-app-alerts`
 

@@ -32,15 +32,15 @@
 - **Stars**: ⭐ 9,582
 - **Tags**: `#developer-apis` `#public-apis` `#curated-list`
 
-### [open-free-llm-api/awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis)
-- **What it does**: Curated directory of 134+ free LLM APIs and API keys spanning 40+ AI model providers.
-- **Primary Stack**: `Other`
-- **Stars**: ⭐ 4,261
-- **Tags**: `#free-llm-apis` `#api-keys` `#ai-endpoints`
-
 ### [mmccaff/PlacesToPostYourStartup](https://github.com/mmccaff/PlacesToPostYourStartup)
 - **What it does**: Hand-curated directory of launch pads, communities, and portals to acquire early beta adopters.
 - **Primary Stack**: `Other`
 - **Stars**: ⭐ 8,091
 - **Tags**: `#startup-launch` `#directories` `#growth`
+
+### [open-free-llm-api/awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis)
+- **What it does**: Curated directory of 134+ free LLM APIs and API keys spanning 40+ AI model providers.
+- **Primary Stack**: `Other`
+- **Stars**: ⭐ 4,261
+- **Tags**: `#free-llm-apis` `#api-keys` `#ai-endpoints`
 

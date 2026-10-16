@@ -26,11 +26,35 @@
 - **Stars**: ⭐ 101,089
 - **Tags**: `#agent-memory` `#context` `#claude` `#cursor`
 
+### [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus)
+- **What it does**: Privacy-centric self-hosted AI workspace providing private document indexing and collaborative models.
+- **Primary Stack**: `Python`
+- **Stars**: ⭐ 93,631
+- **Tags**: `#self-hosted` `#ai-workspace` `#privacy`
+
 ### [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 - **What it does**: Local-first control plane cataloging 2,100+ installable agentic skills for Claude, Cursor, and Antigravity.
 - **Primary Stack**: `Python`
 - **Stars**: ⭐ 47,696
 - **Tags**: `#skills-catalog` `#antigravity` `#claude-code` `#mcp`
+
+### [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman)
+- **What it does**: Ultralight, cost-efficient Rust agent harness capable of hosting 500+ autonomous agents on minimal VPS hardware.
+- **Primary Stack**: `Rust`
+- **Stars**: ⭐ 42,086
+- **Tags**: `#agent-harness` `#rust` `#local-first`
+
+### [ComposioHQ/composio](https://github.com/ComposioHQ/composio)
+- **What it does**: Unified tool orchestration platform and SDK providing 1,000+ app integrations for AI agents.
+- **Primary Stack**: `TypeScript`
+- **Stars**: ⭐ 30,579
+- **Tags**: `#tool-orchestration` `#mcp` `#integrations`
+
+### [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)
+- **What it does**: Fully autonomous multi-agent offensive security system for end-to-end penetration testing.
+- **Primary Stack**: `Go`
+- **Stars**: ⭐ 30,529
+- **Tags**: `#ai-agents` `#pentesting` `#autonomous-security`
 
 ### [alibaba/page-agent](https://github.com/alibaba/page-agent)
 - **What it does**: In-page JavaScript GUI agent enabling natural language command and control over web interfaces.
@@ -56,6 +80,12 @@
 - **Stars**: ⭐ 18,719
 - **Tags**: `#agent-training` `#rl` `#mlops` `#microsoft`
 
+### [google/artemis](https://github.com/google/artemis)
+- **What it does**: Google's framework translating natural-language instructions into reliable end-to-end Android automation.
+- **Primary Stack**: `Python`
+- **Stars**: ⭐ 11,913
+- **Tags**: `#android-automation` `#mobile-agents` `#benchmarks`
+
 ### [GetStream/Vision-Agents](https://github.com/GetStream/Vision-Agents)
 - **What it does**: Ultra-low latency multimodal voice and vision agent framework powered by Stream's global edge network.
 - **Primary Stack**: `Python`
@@ -67,6 +97,18 @@
 - **Primary Stack**: `TypeScript`
 - **Stars**: ⭐ 1,553
 - **Tags**: `#meeting-agent` `#transcription` `#real-time` `#video-db`
+
+### [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)
+- **What it does**: Suite of thirteen Claude skills running Instagram account operations, hook generation, and research.
+- **Primary Stack**: `Python`
+- **Stars**: ⭐ 1,539
+- **Tags**: `#claude-skills` `#instagram-automation` `#social-ai`
+
+### [blendi-remade/agentcraft](https://github.com/blendi-remade/agentcraft)
+- **What it does**: Modular agent framework and sandbox orchestrator for building multi-step agent environments.
+- **Primary Stack**: `Java`
+- **Stars**: ⭐ 799
+- **Tags**: `#agent-framework` `#java` `#orchestration`
 
 ### [kanwas-ai/kanwas](https://github.com/kanwas-ai/kanwas)
 - **What it does**: Shared interactive whiteboard and context board designed for collaborative human-agent task planning.
@@ -80,51 +122,9 @@
 - **Stars**: ⭐ 579
 - **Tags**: `#desktop-assistant` `#screen-aware` `#rust`
 
-### [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi)
-- **What it does**: Fully autonomous multi-agent offensive security system for end-to-end penetration testing.
-- **Primary Stack**: `Go`
-- **Stars**: ⭐ 30,529
-- **Tags**: `#ai-agents` `#pentesting` `#autonomous-security`
-
 ### [jhmeel/bigfoot](https://github.com/jhmeel/bigfoot)
 - **What it does**: Offline-first cursor companion for Windows that sees your screen, talks, draws, and solves math.
 - **Primary Stack**: `JavaScript`
 - **Stars**: ⭐ 36
 - **Tags**: `#local-ai` `#screen-agent` `#offline-assistant`
-
-### [blendi-remade/agentcraft](https://github.com/blendi-remade/agentcraft)
-- **What it does**: Modular agent framework and sandbox orchestrator for building multi-step agent environments.
-- **Primary Stack**: `Java`
-- **Stars**: ⭐ 799
-- **Tags**: `#agent-framework` `#java` `#orchestration`
-
-### [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)
-- **What it does**: Suite of thirteen Claude skills running Instagram account operations, hook generation, and research.
-- **Primary Stack**: `Python`
-- **Stars**: ⭐ 1,539
-- **Tags**: `#claude-skills` `#instagram-automation` `#social-ai`
-
-### [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman)
-- **What it does**: Ultralight, cost-efficient Rust agent harness capable of hosting 500+ autonomous agents on minimal VPS hardware.
-- **Primary Stack**: `Rust`
-- **Stars**: ⭐ 42,086
-- **Tags**: `#agent-harness` `#rust` `#local-first`
-
-### [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus)
-- **What it does**: Privacy-centric self-hosted AI workspace providing private document indexing and collaborative models.
-- **Primary Stack**: `Python`
-- **Stars**: ⭐ 93,631
-- **Tags**: `#self-hosted` `#ai-workspace` `#privacy`
-
-### [google/artemis](https://github.com/google/artemis)
-- **What it does**: Google's framework translating natural-language instructions into reliable end-to-end Android automation.
-- **Primary Stack**: `Python`
-- **Stars**: ⭐ 11,913
-- **Tags**: `#android-automation` `#mobile-agents` `#benchmarks`
-
-### [ComposioHQ/composio](https://github.com/ComposioHQ/composio)
-- **What it does**: Unified tool orchestration platform and SDK providing 1,000+ app integrations for AI agents.
-- **Primary Stack**: `TypeScript`
-- **Stars**: ⭐ 30,579
-- **Tags**: `#tool-orchestration` `#mcp` `#integrations`
 
