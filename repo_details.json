@@ -2725,5 +2725,28 @@
       "document-tools"
     ],
     "node_id": "R_kgDOU1UaEg"
+  },
+  {
+    "full_name": "storytold/filmcraft",
+    "category_id": "05-Vision-3D-Creative-Media",
+    "category_title": "Vision, 3D & Creative Media AI",
+    "one_line_description": "Clean-room, non-linear video editing studio written entirely from scratch in pure Rust.",
+    "html_url": "https://github.com/storytold/filmcraft",
+    "stars": 13913,
+    "language": "Rust",
+    "topics": [
+      "art",
+      "rust",
+      "video",
+      "video-editing",
+      "video-editor",
+      "video-processing"
+    ],
+    "tags": [
+      "video-editor",
+      "rust",
+      "creative-media"
+    ],
+    "node_id": "R_kgDOU1UwWQ"
   }
 ]
