@@ -5,7 +5,7 @@
     "category_title": "Curated Resources, Free APIs & Directory Lists",
     "one_line_description": "The web's preeminent collective index of free APIs for software development, categorized by domain.",
     "html_url": "https://github.com/public-apis/public-apis",
-    "stars": 479410,
+    "stars": 489177,
     "language": "Python",
     "topics": [
       "api",
@@ -35,7 +35,7 @@
     "category_title": "AI Agents & Autonomous Frameworks",
     "one_line_description": "Structured agentic skills library and software development methodology tailored for AI coding assistants.",
     "html_url": "https://github.com/obra/superpowers",
-    "stars": 285801,
+    "stars": 300042,
     "language": "Shell",
     "topics": [
       "ai",
@@ -60,7 +60,7 @@
     "category_title": "Curated Resources, Free APIs & Directory Lists",
     "one_line_description": "Practical guide and repository of zero-cost domain name registration methods and DNS configuration tutorials.",
     "html_url": "https://github.com/DigitalPlatDev/FreeDomain",
-    "stars": 198999,
+    "stars": 204397,
     "language": "Markdown",
     "topics": [
       "digitalplat",
@@ -92,7 +92,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "GitHub's official toolkit and structured framework for implementing Spec-Driven Development.",
     "html_url": "https://github.com/github/spec-kit",
-    "stars": 136064,
+    "stars": 141459,
     "language": "Python",
     "topics": [
       "ai",
@@ -116,7 +116,7 @@
     "category_title": "Vision, 3D & Creative Media AI",
     "one_line_description": "Modular node-based visual pipeline and API backend for designing advanced image, video, and diffusion workflows.",
     "html_url": "https://github.com/Comfy-Org/ComfyUI",
-    "stars": 132787,
+    "stars": 137749,
     "language": "Python",
     "topics": [
       "ai",
@@ -140,7 +140,7 @@
     "category_title": "AI Agents & Autonomous Frameworks",
     "one_line_description": "Autonomous open-source AI agent that controls web browsers to automate multi-step web tasks and form filling.",
     "html_url": "https://github.com/browser-use/browser-use",
-    "stars": 114383,
+    "stars": 118123,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -165,7 +165,7 @@
     "category_title": "UI/UX, Animation & Frontend Systems",
     "one_line_description": "Desktop app and open-source Claude Design alternative transforming coding agents into UI prototype engines.",
     "html_url": "https://github.com/nexu-io/open-design",
-    "stars": 95789,
+    "stars": 101384,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -202,7 +202,7 @@
     "category_title": "AI Agents & Autonomous Frameworks",
     "one_line_description": "Cross-session persistent context engine that compresses and injects agent memory across coding sessions.",
     "html_url": "https://github.com/thedotmack/claude-mem",
-    "stars": 93747,
+    "stars": 101089,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -240,7 +240,7 @@
     "category_title": "Web Scraping, Headless Browsers & Automation",
     "one_line_description": "Adaptive web scraping framework engineered to bypass detection and scale from single requests to full crawls.",
     "html_url": "https://github.com/D4Vinci/Scrapling",
-    "stars": 80534,
+    "stars": 87949,
     "language": "Python",
     "topics": [
       "ai",
@@ -278,8 +278,8 @@
     "category_title": "UI/UX, Animation & Frontend Systems",
     "one_line_description": "Design language and prompt system that trains AI coding assistants to generate superior user interfaces.",
     "html_url": "https://github.com/pbakaus/impeccable",
-    "stars": 67604,
-    "language": "JavaScript",
+    "stars": 81683,
+    "language": "Rust",
     "topics": [],
     "tags": [
       "ai-design-system",
@@ -294,7 +294,7 @@
     "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
     "one_line_description": "Renowned DNS sinkhole providing network-wide internet advertisement and malicious tracker blocking.",
     "html_url": "https://github.com/pi-hole/pi-hole",
-    "stars": 60873,
+    "stars": 61287,
     "language": "Shell",
     "topics": [
       "ad-blocker",
@@ -323,7 +323,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "Client-side code intelligence engine running entirely in-browser to generate interactive knowledge graphs.",
     "html_url": "https://github.com/abhigyanpatwari/GitNexus",
-    "stars": 47271,
+    "stars": 47906,
     "language": "TypeScript",
     "topics": [],
     "tags": [
@@ -339,7 +339,7 @@
     "category_title": "AI Agents & Autonomous Frameworks",
     "one_line_description": "Local-first control plane cataloging 2,100+ installable agentic skills for Claude, Cursor, and Antigravity.",
     "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-    "stars": 46325,
+    "stars": 47696,
     "language": "Python",
     "topics": [
       "agent-skills",
@@ -377,7 +377,7 @@
     "category_title": "Foundation Models & Inference Engines",
     "one_line_description": "Official high-performance inference framework for 1-bit LLMs enabling ultra-fast CPU and GPU execution.",
     "html_url": "https://github.com/microsoft/BitNet",
-    "stars": 40234,
+    "stars": 41174,
     "language": "C++",
     "topics": [],
     "tags": [
@@ -394,7 +394,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "Open-source desktop screen recording studio providing automatic zooming demos without subscriptions.",
     "html_url": "https://github.com/siddharthvaddem/openscreen",
-    "stars": 39932,
+    "stars": 39927,
     "language": "TypeScript",
     "topics": [
       "electron",
@@ -417,7 +417,7 @@
     "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
     "one_line_description": "Elegant, community-driven personal cloud operating system for easily managing Docker containers on home servers.",
     "html_url": "https://github.com/IceWhaleTech/CasaOS",
-    "stars": 37219,
+    "stars": 37315,
     "language": "Go",
     "topics": [
       "casaos",
@@ -445,7 +445,7 @@
     "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
     "one_line_description": "Self-hosted network-wide DNS server with integrated ad-blocking, parental control, and privacy dashboard.",
     "html_url": "https://github.com/AdguardTeam/AdGuardHome",
-    "stars": 36852,
+    "stars": 37462,
     "language": "TypeScript",
     "topics": [
       "adblock",
@@ -473,7 +473,7 @@
     "category_title": "Curated Resources, Free APIs & Directory Lists",
     "one_line_description": "Comprehensive collection of 100+ open-source clones of top websites and apps with source code and tech stacks.",
     "html_url": "https://github.com/GorvGoyl/Clone-Wars",
-    "stars": 36748,
+    "stars": 37104,
     "language": "Other",
     "topics": [
       "airbnb",
@@ -499,7 +499,7 @@
     "category_title": "RAG, Search & Document Intelligence",
     "one_line_description": "Vectorless document indexing system enabling deep reasoning-based retrieval without vector chunking.",
     "html_url": "https://github.com/VectifyAI/PageIndex",
-    "stars": 35624,
+    "stars": 39146,
     "language": "Python",
     "topics": [
       "agentic-ai",
@@ -529,7 +529,7 @@
     "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
     "one_line_description": "Lightweight HTTP-based pub-sub push notification service that delivers alerts to phones via simple POST requests.",
     "html_url": "https://github.com/binwiederhier/ntfy",
-    "stars": 34178,
+    "stars": 34851,
     "language": "Go",
     "topics": [
       "curl",
@@ -554,7 +554,7 @@
     "category_title": "Foundation Models & Inference Engines",
     "one_line_description": "Pretrained time-series foundation model by Google Research for zero-shot forecasting on numerical data.",
     "html_url": "https://github.com/google-research/timesfm",
-    "stars": 32339,
+    "stars": 34525,
     "language": "Python",
     "topics": [],
     "tags": [
@@ -571,7 +571,7 @@
     "category_title": "Foundation Models & Inference Engines",
     "one_line_description": "Next-generation AI engine and development stack featuring the MAX inference platform and Mojo language.",
     "html_url": "https://github.com/modular/modular",
-    "stars": 29710,
+    "stars": 29957,
     "language": "Mojo",
     "topics": [
       "ai",
@@ -596,7 +596,7 @@
     "category_title": "RAG, Search & Document Intelligence",
     "one_line_description": "AI-ready PDF parser converting complex documents, tables, and forms into clean Markdown and JSON.",
     "html_url": "https://github.com/opendataloader-project/opendataloader-pdf",
-    "stars": 29104,
+    "stars": 29719,
     "language": "Java",
     "topics": [
       "a11y",
@@ -634,7 +634,7 @@
     "category_title": "AI Agents & Autonomous Frameworks",
     "one_line_description": "In-page JavaScript GUI agent enabling natural language command and control over web interfaces.",
     "html_url": "https://github.com/alibaba/page-agent",
-    "stars": 29055,
+    "stars": 29456,
     "language": "TypeScript",
     "topics": [
       "agent",
@@ -660,7 +660,7 @@
     "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
     "one_line_description": "Self-hosted bookmarking and read-it-later application featuring automated AI categorization and full-text search.",
     "html_url": "https://github.com/karakeep-app/karakeep",
-    "stars": 28993,
+    "stars": 29694,
     "language": "TypeScript",
     "topics": [
       "bookmark-manager",
@@ -684,7 +684,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "Cross-platform screen recorder that produces polished demo videos with dynamic zooms without post-editing.",
     "html_url": "https://github.com/webadderallorg/Recordly",
-    "stars": 27644,
+    "stars": 33903,
     "language": "TypeScript",
     "topics": [
       "electron",
@@ -709,7 +709,7 @@
     "category_title": "Web Scraping, Headless Browsers & Automation",
     "one_line_description": "Curated directory of 280+ battle-tested n8n automation workflow templates for AI agents, DevOps, and messaging.",
     "html_url": "https://github.com/enescingoz/awesome-n8n-templates",
-    "stars": 25314,
+    "stars": 25959,
     "language": "Other",
     "topics": [
       "ai-agents",
@@ -742,7 +742,7 @@
     "category_title": "AI Agents & Autonomous Frameworks",
     "one_line_description": "Multi-agent consensus framework where multiple LLMs debate, review, and vote to answer complex questions.",
     "html_url": "https://github.com/karpathy/llm-council",
-    "stars": 24790,
+    "stars": 25493,
     "language": "Python",
     "topics": [],
     "tags": [
@@ -759,7 +759,7 @@
     "category_title": "Speech, Voice & Audio AI",
     "one_line_description": "Self-hosted ElevenLabs alternative for voice cloning, dubbing, TTS, and transcription across 646 languages.",
     "html_url": "https://github.com/debpalash/VoiceStudio",
-    "stars": 24332,
+    "stars": 69386,
     "language": "Python",
     "topics": [
       "ai",
@@ -797,7 +797,7 @@
     "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
     "one_line_description": "Lightweight, always-free local AWS cloud emulator serving as a drop-in alternative to LocalStack.",
     "html_url": "https://github.com/floci-io/floci",
-    "stars": 24069,
+    "stars": 26853,
     "language": "Java",
     "topics": [
       "aws",
@@ -824,7 +824,7 @@
     "category_title": "Vision, 3D & Creative Media AI",
     "one_line_description": "Original reference implementation of 3D Gaussian Splatting for real-time, high-fidelity radiance field rendering.",
     "html_url": "https://github.com/graphdeco-inria/gaussian-splatting",
-    "stars": 23800,
+    "stars": 24213,
     "language": "Python",
     "topics": [
       "computer-graphics",
@@ -844,7 +844,7 @@
     "category_title": "Vision, 3D & Creative Media AI",
     "one_line_description": "Lightweight facial analysis library for Python supporting face recognition, emotion, age, and gender detection.",
     "html_url": "https://github.com/serengil/deepface",
-    "stars": 23416,
+    "stars": 23557,
     "language": "Python",
     "topics": [
       "age-prediction",
@@ -878,7 +878,7 @@
     "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
     "one_line_description": "High-performance single-binary newsletter and transactional mailing list manager powered by PostgreSQL.",
     "html_url": "https://github.com/knadh/listmonk",
-    "stars": 23389,
+    "stars": 23799,
     "language": "Go",
     "topics": [
       "campaign",
@@ -909,7 +909,7 @@
     "category_title": "AI Agents & Autonomous Frameworks",
     "one_line_description": "Ultra-lightweight, memory-efficient terminal coding agent harness supporting Claude, OpenAI, and MCP protocols.",
     "html_url": "https://github.com/1jehuang/jcode",
-    "stars": 19565,
+    "stars": 20890,
     "language": "Rust",
     "topics": [
       "ai",
@@ -939,7 +939,7 @@
     "category_title": "Vision, 3D & Creative Media AI",
     "one_line_description": "End-to-end framework to fine-tune personal AI avatars and digital twins from exported chat histories.",
     "html_url": "https://github.com/xming521/WeClone",
-    "stars": 18212,
+    "stars": 18300,
     "language": "Python",
     "topics": [
       "chat-history",
@@ -961,7 +961,7 @@
     "category_title": "AI Agents & Autonomous Frameworks",
     "one_line_description": "Scalable reinforcement learning and training framework designed to optimize AI agents across complex tasks.",
     "html_url": "https://github.com/microsoft/agent-lightning",
-    "stars": 18071,
+    "stars": 18719,
     "language": "Python",
     "topics": [
       "agent",
@@ -984,7 +984,7 @@
     "category_title": "Security, Hardware & Spatial Experiments",
     "one_line_description": "Procedural generator that converts real-world geographic coordinates into detailed Minecraft worlds via OpenStreetMap.",
     "html_url": "https://github.com/louis-e/arnis",
-    "stars": 17829,
+    "stars": 18282,
     "language": "Rust",
     "topics": [
       "maps",
@@ -1009,7 +1009,7 @@
     "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
     "one_line_description": "Self-hosted, open-source WhatsApp API gateway allowing programmatic messaging without per-message charges.",
     "html_url": "https://github.com/rmyndharis/OpenWA",
-    "stars": 14087,
+    "stars": 15489,
     "language": "TypeScript",
     "topics": [
       "api",
@@ -1038,7 +1038,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "Official web application frontend for Stremio, the modular multi-source media streaming platform.",
     "html_url": "https://github.com/Stremio/stremio-web",
-    "stars": 13859,
+    "stars": 14636,
     "language": "JavaScript",
     "topics": [
       "hacktoberfest",
@@ -1057,7 +1057,7 @@
     "category_title": "Speech, Voice & Audio AI",
     "one_line_description": "All-in-one Gradio WebUI for zero-shot voice cloning, multi-engine speech synthesis, and Demucs vocal isolation.",
     "html_url": "https://github.com/abus-aikorea/voice-pro",
-    "stars": 12795,
+    "stars": 13019,
     "language": "Python",
     "topics": [
       "audiobook",
@@ -1094,7 +1094,7 @@
     "category_title": "RAG, Search & Document Intelligence",
     "one_line_description": "Layout-aware document OCR model engineered to accurately parse complex tables, forms, and handwriting.",
     "html_url": "https://github.com/datalab-to/chandra",
-    "stars": 12256,
+    "stars": 12502,
     "language": "Python",
     "topics": [
       "ai",
@@ -1114,7 +1114,7 @@
     "category_title": "Vision, 3D & Creative Media AI",
     "one_line_description": "3D generative model using compact structured latents to produce high-resolution textured 3D meshes.",
     "html_url": "https://github.com/microsoft/TRELLIS.2",
-    "stars": 11170,
+    "stars": 12040,
     "language": "Python",
     "topics": [],
     "tags": [
@@ -1130,7 +1130,7 @@
     "category_title": "Web Scraping, Headless Browsers & Automation",
     "one_line_description": "Stealth headless browser engineered to bypass Cloudflare, bot fingerprinting, and anti-scraping protections.",
     "html_url": "https://github.com/jo-inc/camofox-browser",
-    "stars": 10962,
+    "stars": 11617,
     "language": "JavaScript",
     "topics": [
       "ai-agent",
@@ -1163,7 +1163,7 @@
     "category_title": "Web Scraping, Headless Browsers & Automation",
     "one_line_description": "High-performance browser automation orchestrator featuring stealth injection and a real-time dashboard.",
     "html_url": "https://github.com/pinchtab/pinchtab",
-    "stars": 10252,
+    "stars": 10389,
     "language": "Go",
     "topics": [
       "browser-automation",
@@ -1188,7 +1188,7 @@
     "category_title": "RAG, Search & Document Intelligence",
     "one_line_description": "Pixel-native multimodal search engine that indexes rendered visuals directly to bypass DOM parsing.",
     "html_url": "https://github.com/StarTrail-org/PixelRAG",
-    "stars": 9943,
+    "stars": 10283,
     "language": "Python",
     "topics": [
       "agent",
@@ -1214,7 +1214,7 @@
     "category_title": "Curated Resources, Free APIs & Directory Lists",
     "one_line_description": "Community-maintained collection of reliable public APIs with rate limits and authentication breakdowns.",
     "html_url": "https://github.com/marcelscruz/public-apis",
-    "stars": 9450,
+    "stars": 9582,
     "language": "JavaScript",
     "topics": [
       "apis",
@@ -1240,7 +1240,7 @@
     "category_title": "Speech, Voice & Audio AI",
     "one_line_description": "Sleek macOS menu bar app for per-application volume control, multi-device routing, and 10-band equalization.",
     "html_url": "https://github.com/ronitsingh10/FineTune",
-    "stars": 9243,
+    "stars": 9739,
     "language": "Swift",
     "topics": [
       "audio",
@@ -1273,7 +1273,7 @@
     "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
     "one_line_description": "Self-hosted CORS proxy and web unpaywaller that strips headers and modifies HTML based on 12ft.io principles.",
     "html_url": "https://github.com/everywall/ladder",
-    "stars": 8953,
+    "stars": 9182,
     "language": "Go",
     "topics": [
       "bypass",
@@ -1297,7 +1297,7 @@
     "category_title": "AI Agents & Autonomous Frameworks",
     "one_line_description": "Ultra-low latency multimodal voice and vision agent framework powered by Stream's global edge network.",
     "html_url": "https://github.com/GetStream/Vision-Agents",
-    "stars": 8120,
+    "stars": 8171,
     "language": "Python",
     "topics": [
       "agentic-ai",
@@ -1326,7 +1326,7 @@
     "category_title": "Vision, 3D & Creative Media AI",
     "one_line_description": "Multi-turn conversational avatar and video generation system designed for expressive long-context animations.",
     "html_url": "https://github.com/meituan-longcat/LongCat-Video",
-    "stars": 7863,
+    "stars": 9187,
     "language": "Python",
     "topics": [],
     "tags": [
@@ -1342,7 +1342,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "Fast, scriptable command-line interface for automating App Store Connect releases, TestFlight builds, and certs.",
     "html_url": "https://github.com/rorkai/App-Store-Connect-CLI",
-    "stars": 7218,
+    "stars": 7936,
     "language": "Go",
     "topics": [
       "app-store-connect",
@@ -1375,7 +1375,7 @@
     "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
     "one_line_description": "High-speed DNS tunneling VPN engineered for robust censorship circumvention over high-packet-loss networks.",
     "html_url": "https://github.com/masterking32/MasterDnsVPN",
-    "stars": 7006,
+    "stars": 7103,
     "language": "Go",
     "topics": [
       "dns",
@@ -1404,7 +1404,7 @@
     "category_title": "UI/UX, Animation & Frontend Systems",
     "one_line_description": "Collection of agent skills and guidelines focused on building polished, accessible web interfaces.",
     "html_url": "https://github.com/jakubkrehel/skills",
-    "stars": 6421,
+    "stars": 7959,
     "language": "Markdown",
     "topics": [],
     "tags": [
@@ -1420,7 +1420,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "Ad-free, cross-platform Electron desktop client for discovering and streaming movies, series, and anime.",
     "html_url": "https://github.com/truelockmc/streambert",
-    "stars": 6079,
+    "stars": 6291,
     "language": "JavaScript",
     "topics": [
       "anime",
@@ -1452,7 +1452,7 @@
     "category_title": "Foundation Models & Inference Engines",
     "one_line_description": "Block diffusion framework implementing flash speculative decoding to accelerate LLM token generation.",
     "html_url": "https://github.com/z-lab/dflash",
-    "stars": 6075,
+    "stars": 6172,
     "language": "Python",
     "topics": [],
     "tags": [
@@ -1468,7 +1468,7 @@
     "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
     "one_line_description": "Minimalist, dead-simple point-to-point VPN protocol and client designed to traverse restrictive firewalls.",
     "html_url": "https://github.com/jedisct1/dsvpn",
-    "stars": 5821,
+    "stars": 5817,
     "language": "C",
     "topics": [
       "privacy",
@@ -1489,7 +1489,7 @@
     "category_title": "Speech, Voice & Audio AI",
     "one_line_description": "Open-source voice AI platform and telephony stack offering a visual workflow builder alternative to Vapi.",
     "html_url": "https://github.com/dograh-hq/dograh",
-    "stars": 5637,
+    "stars": 5884,
     "language": "Python",
     "topics": [
       "ai-calling",
@@ -1527,7 +1527,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "Sleek terminal-based torrent search engine and streaming downloader with zero external dependencies.",
     "html_url": "https://github.com/baairon/torlink",
-    "stars": 5632,
+    "stars": 5924,
     "language": "TypeScript",
     "topics": [
       "crossplatform",
@@ -1551,7 +1551,7 @@
     "category_title": "Vision, 3D & Creative Media AI",
     "one_line_description": "Automation library for generating production-ready Lottie animations directly using AI coding tools.",
     "html_url": "https://github.com/diffusionstudio/lottie",
-    "stars": 5455,
+    "stars": 5587,
     "language": "TypeScript",
     "topics": [],
     "tags": [
@@ -1567,7 +1567,7 @@
     "category_title": "Foundation Models & Inference Engines",
     "one_line_description": "Local-first clinical AI suite with 2,200+ models for HIPAA-compliant NER and PII de-identification on-device.",
     "html_url": "https://github.com/maziyarpanahi/openmed",
-    "stars": 5309,
+    "stars": 5693,
     "language": "Python",
     "topics": [
       "android",
@@ -1605,7 +1605,7 @@
     "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
     "one_line_description": "Programmatic SMS gateway software turning Android smartphones into send/receive messaging hubs via HTTP.",
     "html_url": "https://github.com/NdoleStudio/httpsms",
-    "stars": 5078,
+    "stars": 6023,
     "language": "Go",
     "topics": [
       "android-sms",
@@ -1630,7 +1630,7 @@
     "category_title": "Vision, 3D & Creative Media AI",
     "one_line_description": "Free browser-based video editing suite providing a watermark-free, zero-upload open-source CapCut alternative.",
     "html_url": "https://github.com/Augani/openreel-video",
-    "stars": 5068,
+    "stars": 5373,
     "language": "TypeScript",
     "topics": [],
     "tags": [
@@ -1647,7 +1647,7 @@
     "category_title": "Web Scraping, Headless Browsers & Automation",
     "one_line_description": "Automated bulk Gmail account creation tool with anti-fingerprinting and SMS verification bypass.",
     "html_url": "https://github.com/ShadowHackrs/gmail-account-creator",
-    "stars": 5025,
+    "stars": 5406,
     "language": "Python",
     "topics": [],
     "tags": [
@@ -1663,7 +1663,7 @@
     "category_title": "Speech, Voice & Audio AI",
     "one_line_description": "Compact 100M-parameter multilingual TTS model delivering real-time 48kHz stereo speech directly on CPU.",
     "html_url": "https://github.com/OpenMOSS/MOSS-TTS-Nano",
-    "stars": 4337,
+    "stars": 4494,
     "language": "Python",
     "topics": [
       "audio-tokenizer",
@@ -1695,7 +1695,7 @@
     "category_title": "Speech, Voice & Audio AI",
     "one_line_description": "Modern web platform for isolating vocals, drums, bass, and instrumental tracks for remixing and transcription.",
     "html_url": "https://github.com/stemdeckapp/stemdeck",
-    "stars": 3702,
+    "stars": 4138,
     "language": "JavaScript",
     "topics": [],
     "tags": [
@@ -1711,7 +1711,7 @@
     "category_title": "Foundation Models & Inference Engines",
     "one_line_description": "Memory Sparse Attention framework providing scalable, trainable latent memory for 100M-token contexts.",
     "html_url": "https://github.com/EverMind-AI/MSA",
-    "stars": 3517,
+    "stars": 3518,
     "language": "Python",
     "topics": [],
     "tags": [
@@ -1728,7 +1728,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "Reverse-engineered Python client library providing programmatic access to Google Gemini web services.",
     "html_url": "https://github.com/HanaokaYuzu/Gemini-API",
-    "stars": 3504,
+    "stars": 3597,
     "language": "Python",
     "topics": [
       "ai",
@@ -1760,7 +1760,7 @@
     "category_title": "UI/UX, Animation & Frontend Systems",
     "one_line_description": "Actionable design engineering principles and agent rules to elevate tactile feel, transitions, and micro-interactions.",
     "html_url": "https://github.com/jakubkrehel/make-interfaces-feel-better",
-    "stars": 3423,
+    "stars": 3681,
     "language": "Markdown",
     "topics": [],
     "tags": [
@@ -1776,7 +1776,7 @@
     "category_title": "Security, Hardware & Spatial Experiments",
     "one_line_description": "Modern Rust-based terminal tool for Wi-Fi security auditing, rogue AP detection, and packet inspection.",
     "html_url": "https://github.com/martin-olivier/airgorah",
-    "stars": 3237,
+    "stars": 4233,
     "language": "Rust",
     "topics": [
       "aircrack-ng",
@@ -1803,7 +1803,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "Single-file proxy converting the free Google Gemini web interface into an OpenAI-compatible REST API.",
     "html_url": "https://github.com/Sophomoresty/gemini-web2api",
-    "stars": 3180,
+    "stars": 3454,
     "language": "Python",
     "topics": [],
     "tags": [
@@ -1819,7 +1819,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "Command-line interface, Python library, and Model Context Protocol (MCP) server for Google Flights intelligence.",
     "html_url": "https://github.com/punitarani/fli",
-    "stars": 3147,
+    "stars": 3230,
     "language": "Python",
     "topics": [
       "api",
@@ -1842,7 +1842,7 @@
     "category_title": "Vision, 3D & Creative Media AI",
     "one_line_description": "Audio-driven multi-person conversational video generation framework synthesizing synchronized speech and expressions.",
     "html_url": "https://github.com/MeiGen-AI/MultiTalk",
-    "stars": 2999,
+    "stars": 3002,
     "language": "Python",
     "topics": [],
     "tags": [
@@ -1858,7 +1858,7 @@
     "category_title": "Curated Resources, Free APIs & Directory Lists",
     "one_line_description": "Curated directory of 134+ free LLM APIs and API keys spanning 40+ AI model providers.",
     "html_url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-    "stars": 2941,
+    "stars": 4261,
     "language": "Other",
     "topics": [
       "free-llm-api",
@@ -1881,7 +1881,7 @@
     "category_title": "UI/UX, Animation & Frontend Systems",
     "one_line_description": "Curated library of copy-paste Tailwind CSS and React animation components for modern web design.",
     "html_url": "https://github.com/codse/animata",
-    "stars": 2797,
+    "stars": 2967,
     "language": "TypeScript",
     "topics": [
       "animation",
@@ -1907,7 +1907,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "Zero-configuration CLI tool that immediately serves and opens web builds inside local Apple iOS Simulators.",
     "html_url": "https://github.com/EvanBacon/serve-sim",
-    "stars": 2781,
+    "stars": 2879,
     "language": "TypeScript",
     "topics": [
       "agent",
@@ -1928,7 +1928,7 @@
     "category_title": "Vision, 3D & Creative Media AI",
     "one_line_description": "Open-source programmatic video editor built specifically for AI agents where edits compile into video.",
     "html_url": "https://github.com/diffusionstudio/editor",
-    "stars": 2669,
+    "stars": 3324,
     "language": "TypeScript",
     "topics": [],
     "tags": [
@@ -1944,7 +1944,7 @@
     "category_title": "Foundation Models & Inference Engines",
     "one_line_description": "Official tutorials and edge deployment recipes for Liquid AI non-transformer foundational models and LEAP SDK.",
     "html_url": "https://github.com/Liquid4All/cookbook",
-    "stars": 2471,
+    "stars": 2561,
     "language": "Jupyter Notebook",
     "topics": [
       "android",
@@ -1968,7 +1968,7 @@
     "category_title": "Networking, Privacy & Self-Hosted Infrastructure",
     "one_line_description": "Secure local networking CLI that creates instant public URLs and tunnels for localhost development servers.",
     "html_url": "https://github.com/nilbuild/slim",
-    "stars": 2105,
+    "stars": 2125,
     "language": "Go",
     "topics": [],
     "tags": [
@@ -1984,7 +1984,7 @@
     "category_title": "Web Scraping, Headless Browsers & Automation",
     "one_line_description": "Anti-bot browser automation MCP server capable of cloning web user interfaces directly through chat.",
     "html_url": "https://github.com/vibheksoni/stealth-browser-mcp",
-    "stars": 2049,
+    "stars": 2244,
     "language": "Python",
     "topics": [
       "ai-agent-tools",
@@ -2021,7 +2021,7 @@
     "category_title": "Web Scraping, Headless Browsers & Automation",
     "one_line_description": "High-speed, robust Python scraper and API wrapper for querying Google Flights real-time pricing data.",
     "html_url": "https://github.com/AWeirdDev/flights",
-    "stars": 2028,
+    "stars": 2107,
     "language": "Python",
     "topics": [
       "airport",
@@ -2048,7 +2048,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "Terminal user interface for searching, downloading, and streaming movies, television series, and live television.",
     "html_url": "https://github.com/mesamirh/MovieBox-Tui",
-    "stars": 1900,
+    "stars": 2522,
     "language": "Rust",
     "topics": [
       "anime",
@@ -2079,7 +2079,7 @@
     "category_title": "Security, Hardware & Spatial Experiments",
     "one_line_description": "Interactive open-source web application for exploring NASA's global daily full-resolution satellite imagery.",
     "html_url": "https://github.com/nasa-gibs/worldview",
-    "stars": 1858,
+    "stars": 1937,
     "language": "JavaScript",
     "topics": [
       "data-visualization",
@@ -2104,7 +2104,7 @@
     "category_title": "Security, Hardware & Spatial Experiments",
     "one_line_description": "Browser-based steganography utility suite for encoding, concealing, and decoding hidden payloads within media.",
     "html_url": "https://github.com/elder-plinius/ST3GG",
-    "stars": 1775,
+    "stars": 1825,
     "language": "HTML",
     "topics": [
       "steganalysis",
@@ -2124,7 +2124,7 @@
     "category_title": "AI Agents & Autonomous Frameworks",
     "one_line_description": "Live meeting intelligence harness that records, transcribes, and runs real-time agent loops during video calls.",
     "html_url": "https://github.com/video-db/call.md",
-    "stars": 1145,
+    "stars": 1553,
     "language": "TypeScript",
     "topics": [
       "agentic-ai",
@@ -2151,7 +2151,7 @@
     "category_title": "Speech, Voice & Audio AI",
     "one_line_description": "Minimalist voice-AI SDK to provision phone numbers and connect telephony agents in four lines of code.",
     "html_url": "https://github.com/PatterAI/Patter",
-    "stars": 1053,
+    "stars": 1075,
     "language": "Python",
     "topics": [
       "ai-agent",
@@ -2189,7 +2189,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "macOS app that frames mobile screen recordings inside 3D device bezels and applies cinematic zoom motions.",
     "html_url": "https://github.com/ronaldo-avalos/Maya",
-    "stars": 1019,
+    "stars": 1067,
     "language": "Swift",
     "topics": [
       "iphone-screen-recordings",
@@ -2210,7 +2210,7 @@
     "category_title": "AI Agents & Autonomous Frameworks",
     "one_line_description": "Shared interactive whiteboard and context board designed for collaborative human-agent task planning.",
     "html_url": "https://github.com/kanwas-ai/kanwas",
-    "stars": 749,
+    "stars": 752,
     "language": "TypeScript",
     "topics": [
       "agents",
@@ -2232,7 +2232,7 @@
     "category_title": "Trading & Prediction Market Bots",
     "one_line_description": "Quantitative trading bot leveraging 31-member GFS weather ensemble forecasts to trade Polymarket and Kalshi contracts.",
     "html_url": "https://github.com/suislanchez/polymarket-kalshi-weather-bot",
-    "stars": 745,
+    "stars": 782,
     "language": "Python",
     "topics": [
       "ensemble-forecasting",
@@ -2261,7 +2261,7 @@
     "category_title": "Vision, 3D & Creative Media AI",
     "one_line_description": "Computer vision utility that converts photos of physical keys into accurate 3D-printable STL files.",
     "html_url": "https://github.com/makalin/KeyForge3D",
-    "stars": 727,
+    "stars": 861,
     "language": "Python",
     "topics": [
       "3d-printing",
@@ -2290,7 +2290,7 @@
     "category_title": "UI/UX, Animation & Frontend Systems",
     "one_line_description": "Extensible macOS desktop utility bringing iOS Dynamic Island interactions and widgets to the MacBook notch.",
     "html_url": "https://github.com/shobhit99/SuperIsland",
-    "stars": 660,
+    "stars": 674,
     "language": "Swift",
     "topics": [
       "dynamicisland",
@@ -2311,7 +2311,7 @@
     "category_title": "AI Agents & Autonomous Frameworks",
     "one_line_description": "Context-aware floating desktop companion and personal assistant that assists with real-time screen workflows.",
     "html_url": "https://github.com/quiet-node/thuki",
-    "stars": 576,
+    "stars": 579,
     "language": "Rust",
     "topics": [],
     "tags": [
@@ -2327,7 +2327,7 @@
     "category_title": "UI/UX, Animation & Frontend Systems",
     "one_line_description": "High-performance native theme transition library for React Native powered by Nitro Modules.",
     "html_url": "https://github.com/saleh2001k/react-native-nitro-theme-transition",
-    "stars": 168,
+    "stars": 174,
     "language": "TypeScript",
     "topics": [],
     "tags": [
@@ -2343,7 +2343,7 @@
     "category_title": "Developer Power Tools, CLI & Media Workflows",
     "one_line_description": "In-browser canvas tool for designing App Store and Google Play mockup screenshots and promotional previews.",
     "html_url": "https://github.com/dotnetdreamer/open-screenshot-generator",
-    "stars": 95,
+    "stars": 129,
     "language": "TypeScript",
     "topics": [
       "app-store-screenshots",
@@ -2374,7 +2374,7 @@
     "category_title": "UI/UX, Animation & Frontend Systems",
     "one_line_description": "Smooth, physics-based fluid tab bar component for React Native built with Reanimated and Gesture Handler.",
     "html_url": "https://github.com/felipe-software/react-native-jelly-tabs",
-    "stars": 92,
+    "stars": 94,
     "language": "TypeScript",
     "topics": [
       "expo",
@@ -2396,7 +2396,7 @@
     "category_title": "Speech, Voice & Audio AI",
     "one_line_description": "Unofficial Spotify and YouTube Music Android client crafted in Liquid Glass with native DSP audio effects.",
     "html_url": "https://github.com/Lelonio/Square",
-    "stars": 45,
+    "stars": 189,
     "language": "Kotlin",
     "topics": [
       "alternative",
