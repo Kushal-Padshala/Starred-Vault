@@ -2865,5 +2865,30 @@
       "reverse-engineering"
     ],
     "node_id": "R_kgDOONK_fA"
+  },
+  {
+    "full_name": "SYSTRAN/faster-whisper",
+    "category_id": "04-Speech-Voice-Audio-AI",
+    "category_title": "Speech, Voice & Audio AI",
+    "one_line_description": "Reimplementation of OpenAI's Whisper speech-to-text using CTranslate2, delivering 4x speedups.",
+    "html_url": "https://github.com/SYSTRAN/faster-whisper",
+    "stars": 25883,
+    "language": "Python",
+    "topics": [
+      "deep-learning",
+      "inference",
+      "openai",
+      "quantization",
+      "speech-recognition",
+      "speech-to-text",
+      "transformer",
+      "whisper"
+    ],
+    "tags": [
+      "speech-to-text",
+      "ctranslate2",
+      "whisper"
+    ],
+    "node_id": "R_kgDOI8jj-Q"
   }
 ]
