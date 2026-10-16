@@ -2522,5 +2522,21 @@
       "macos-companion"
     ],
     "node_id": "R_kgDOU5GU9A"
+  },
+  {
+    "full_name": "ItzMeKoala/Open-Macro",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Open-source macro pad software and hardware automation utility for custom desktop workflows.",
+    "html_url": "https://github.com/ItzMeKoala/Open-Macro",
+    "stars": 2,
+    "language": "C#",
+    "topics": [],
+    "tags": [
+      "macros",
+      "c-sharp",
+      "desktop-automation"
+    ],
+    "node_id": "R_kgDOVE_S5A"
   }
 ]
