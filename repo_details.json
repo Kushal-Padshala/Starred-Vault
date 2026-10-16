@@ -2748,5 +2748,29 @@
       "creative-media"
     ],
     "node_id": "R_kgDOU1UwWQ"
+  },
+  {
+    "full_name": "storytold/photocraft",
+    "category_id": "05-Vision-3D-Creative-Media",
+    "category_title": "Vision, 3D & Creative Media AI",
+    "one_line_description": "Open-source raster and vector photo editing suite written from scratch in pure Rust.",
+    "html_url": "https://github.com/storytold/photocraft",
+    "stars": 63627,
+    "language": "Rust",
+    "topics": [
+      "art",
+      "image-editing",
+      "image-editing-software",
+      "image-editor",
+      "images",
+      "photo-editing",
+      "rust"
+    ],
+    "tags": [
+      "photo-editor",
+      "rust",
+      "graphics"
+    ],
+    "node_id": "R_kgDOU1UDDw"
   }
 ]
