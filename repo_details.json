@@ -2913,5 +2913,42 @@
       "video-cli"
     ],
     "node_id": "R_kgDOS8p5sw"
+  },
+  {
+    "full_name": "morluto/rea",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Autonomous agentic reverse-engineering tool automating decompilation and static binary analysis.",
+    "html_url": "https://github.com/morluto/rea",
+    "stars": 274580,
+    "language": "TypeScript",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "binary-analysis",
+      "claude-code",
+      "cli",
+      "codex",
+      "cordis",
+      "decompiler",
+      "developer-tools",
+      "dsh",
+      "dsh-plugin",
+      "ghidra",
+      "hopper",
+      "llm",
+      "mcp",
+      "model-context-protocol",
+      "rea",
+      "reverse-engineering",
+      "static-analysis",
+      "touhou"
+    ],
+    "tags": [
+      "reverse-engineering",
+      "agent-skills",
+      "binary-analysis"
+    ],
+    "node_id": "R_kgDOSB6hVQ"
   }
 ]
