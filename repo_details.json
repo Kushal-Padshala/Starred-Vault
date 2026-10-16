@@ -2804,5 +2804,34 @@
       "social-ai"
     ],
     "node_id": "R_kgDOUZDaWQ"
+  },
+  {
+    "full_name": "tinyhumansai/openhuman",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Ultralight, cost-efficient Rust agent harness capable of hosting 500+ autonomous agents on minimal VPS hardware.",
+    "html_url": "https://github.com/tinyhumansai/openhuman",
+    "stars": 42086,
+    "language": "Rust",
+    "topics": [
+      "agent-orchestration",
+      "ai-agents",
+      "ai-assistant",
+      "desktop",
+      "llm",
+      "local-first",
+      "mcp",
+      "personal-ai",
+      "privacy",
+      "rust",
+      "second-brain",
+      "tauri"
+    ],
+    "tags": [
+      "agent-harness",
+      "rust",
+      "local-first"
+    ],
+    "node_id": "R_kgDORTXxrg"
   }
 ]
