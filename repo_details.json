@@ -2600,5 +2600,30 @@
       "bandwidth-bonding"
     ],
     "node_id": "R_kgDOUbsqXw"
+  },
+  {
+    "full_name": "jhmeel/bigfoot",
+    "category_id": "01-AI-Agents-Frameworks",
+    "category_title": "AI Agents & Autonomous Frameworks",
+    "one_line_description": "Offline-first cursor companion for Windows that sees your screen, talks, draws, and solves math.",
+    "html_url": "https://github.com/jhmeel/bigfoot",
+    "stars": 36,
+    "language": "JavaScript",
+    "topics": [
+      "ai-agents",
+      "ai-automation",
+      "electron",
+      "kokoro-tts",
+      "llama-cpp",
+      "qwen3",
+      "qwen3-vl",
+      "whisper"
+    ],
+    "tags": [
+      "local-ai",
+      "screen-agent",
+      "offline-assistant"
+    ],
+    "node_id": "R_kgDOU02sxg"
   }
 ]
