@@ -2684,5 +2684,21 @@
       "file-manager"
     ],
     "node_id": "R_kgDOVCGkwQ"
+  },
+  {
+    "full_name": "storytold/cadcraft",
+    "category_id": "08-Developer-Tools-CLI",
+    "category_title": "Developer Power Tools, CLI & Media Workflows",
+    "one_line_description": "Open-source AutoCAD-style 2D/3D computer-aided drafting and modeling application written in Rust.",
+    "html_url": "https://github.com/storytold/cadcraft",
+    "stars": 5184,
+    "language": "Rust",
+    "topics": [],
+    "tags": [
+      "cad",
+      "rust",
+      "drafting"
+    ],
+    "node_id": "R_kgDOU_DMSg"
   }
 ]
