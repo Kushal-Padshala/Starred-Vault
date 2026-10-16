@@ -3064,5 +3064,21 @@
       "in-app-alerts"
     ],
     "node_id": "R_kgDOUgDMUg"
+  },
+  {
+    "full_name": "browser-use/jev-ultrafast",
+    "category_id": "07-Web-Scraping-Automation",
+    "category_title": "Web Scraping, Headless Browsers & Automation",
+    "one_line_description": "Ultralight, low-latency web automation agent optimized for high-throughput headless browser operations.",
+    "html_url": "https://github.com/browser-use/jev-ultrafast",
+    "stars": 23029,
+    "language": "Python",
+    "topics": [],
+    "tags": [
+      "web-agent",
+      "browser-automation",
+      "headless"
+    ],
+    "node_id": "R_kgDOUeBQeg"
   }
 ]
